@@ -10,3 +10,5 @@ dist/
 
 # dependencies
 node_modules/
+
+data/cache

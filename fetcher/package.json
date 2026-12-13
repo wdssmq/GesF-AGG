@@ -4,8 +4,7 @@
   "version": "0.0.1",
   "private": true,
   "scripts": {
-    "fetch": "node scripts/fetch-sources.mjs",
-    "fetch:offline": "node scripts/fetch-sources.mjs --offline"
+    "build": "node src/fetch.ts && node src/feed.ts"
   },
   "dependencies": {
     "fast-xml-parser": "^5.3.3"

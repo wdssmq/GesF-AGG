@@ -1,0 +1,45 @@
+import { mkdir } from 'node:fs/promises'
+import { fetchGithub, parseGithub } from './fetch-github.ts'
+import { DATA_DIR, loadCache, loadConfig, writeJson } from './lib/lib.ts'
+import { fetchRss, parseRss } from './fetch-rss.ts'
+import type { CacheEntry, SourceCache, SourceItem } from './types.ts'
+
+const CACHE_DIR = new URL('cache/', DATA_DIR)
+
+async function fetchEntries(source: SourceItem): Promise<CacheEntry[]> {
+    if (source.format === 'github_events') {
+        return parseGithub(await fetchGithub(source.url))
+    }
+    return parseRss(await fetchRss(source.url), source.format)
+}
+
+async function main(): Promise<void> {
+    const config = await loadConfig()
+    await mkdir(CACHE_DIR, { recursive: true })
+    for (const group of config.groups) {
+        for (const source of group.sources) {
+            const path = new URL(`${source.id}.json`, CACHE_DIR)
+            const previous = await loadCache(path)
+            let rows: CacheEntry[] | null = null
+            try {
+                rows = await fetchEntries(source)
+            } catch (err) {
+                console.warn(`[!!] ${source.id}: ${(err as Error).message}`)
+            }
+            if (rows === null) {
+                if (previous) console.warn(`    沿用旧缓存：${previous.entries.length} 条`)
+                continue
+            }
+            const cache: SourceCache = {
+                sourceId: source.id,
+                title: source.title,
+                updated: new Date().toISOString(),
+                entries: rows,
+            }
+            await writeJson(path, cache)
+            console.log(`[OK] ${source.id}: 拉取 ${rows.length} 条`)
+        }
+    }
+}
+
+await main()

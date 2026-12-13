@@ -1,0 +1,29 @@
+{
+    "limit": 100,
+    "groups": [
+        {
+            "id": "code",
+            "title": "代码",
+            "sources": [
+                {
+                    "id": "github-wdssmq",
+                    "title": "wdssmq (沉冰浮水)@github",
+                    "url": "https://github.com/wdssmq",
+                    "format": "github_events"
+                }
+            ]
+        },
+        {
+            "id": "video",
+            "title": "视频",
+            "sources": [
+                {
+                    "id": "bilibili-wdssmq",
+                    "title": "沉冰浮水@bilibili",
+                    "url": "https://demo.wdssmq.com/feed.php?oddLater&uid=44744006",
+                    "format": "rss"
+                }
+            ]
+        }
+    ]
+}
