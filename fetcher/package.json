@@ -1,0 +1,13 @@
+{
+  "name": "gesf-fetcher",
+  "type": "module",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "fetch": "node scripts/fetch-sources.mjs",
+    "fetch:offline": "node scripts/fetch-sources.mjs --offline"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.3.3"
+  }
+}
