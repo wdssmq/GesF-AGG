@@ -1,0 +1,12 @@
+.codebuddy/plans
+.history
+.stash
+
+# build output
+dist/
+
+# generated types
+.astro/
+
+# dependencies
+node_modules/
