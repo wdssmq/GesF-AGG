@@ -27,7 +27,7 @@ const entries = groups
     .sort((a, b) => b.published.localeCompare(a.published))
 ---
 
-<main class="min-h-screen bg-base-100 ml-13 mt-17">
+<main class="min-h-screen bg-base-100 ml-13 mt-17 mb-14">
     <div class="mx-auto w-full sm:max-w-154 md:max-w-190 lg:max-w-232">
         <header class="mb-8 flex items-center justify-between">
             <h1 class="text-3xl font-bold">{title}</h1>
@@ -48,5 +48,6 @@ const entries = groups
                 </article>
             </Fragment>
         ))}
+        <h2 class="mb-6 mt-12 text-sm font-semibold opacity-60">End</h2>
     </div>
 </main>
