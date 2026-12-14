@@ -26,8 +26,8 @@ const entries = groups
     .sort((a, b) => b.published.localeCompare(a.published))
 ---
 
-<main class="min-h-screen min-w-0 flex-1 bg-base-100 px-6 pb-16 pt-10 lg:pl-16">
-    <div class="mx-auto max-w-156">
+<main class="min-h-screen bg-base-100 ml-13 mt-17">
+    <div class="mx-auto w-full sm:max-w-154 md:max-w-190 lg:max-w-232">
         <header class="mb-8 flex items-center justify-between">
             <h1 class="text-3xl font-bold">All</h1>
             <span class="text-sm opacity-60">{entries.length} entries</span>
@@ -37,7 +37,7 @@ const entries = groups
                 {(index === 0 || formatDate(entry.published, DAY) !== formatDate(entries[index - 1].published, DAY)) && (
                     <h2 class="mb-3 mt-8 text-sm font-semibold opacity-60">{formatDate(entry.published, DAY)}</h2>
                 )}
-                <article class="mb-4 flex gap-4 border-b border-base-200 pb-4">
+                <article class="mb-4 flex gap-4 border-b border-base-200 pb-4 entry magazine">
                     <div class="h-20 w-28 shrink-0 rounded border border-base-300 bg-base-200"></div>
                     <div class="min-w-0">
                         <a href={entry.link} class="block text-lg font-semibold hover:underline" target="_blank" rel="noreferrer">{entry.title}</a>
