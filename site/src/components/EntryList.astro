@@ -22,9 +22,16 @@ function cleanSummary(value: string) {
     return value.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim()
 }
 
+function toTimestamp(value: string) {
+    const time = Date.parse(value)
+    return Number.isNaN(time)
+        ? 0
+        : time
+}
+
 const entries = groups
     .flatMap(group => group.sources.flatMap(source => source.entries.map(entry => ({ ...entry, source: source.title }))))
-    .sort((a, b) => b.published.localeCompare(a.published))
+    .sort((a, b) => toTimestamp(b.published) - toTimestamp(a.published))
 ---
 
 <main class="min-h-screen bg-base-100 ml-13 mt-17 mb-14">
