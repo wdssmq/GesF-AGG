@@ -17,6 +17,18 @@ function accumulate(fresh: CacheEntry[], old: FeedFile | null, limit: number): C
     return out.slice(0, limit)
 }
 
+function sameEntries(a: CacheEntry[], b: CacheEntry[]): boolean {
+    if (a.length !== b.length) return false
+    return a.every((row, index) => {
+        const prev = b[index]
+        return row.id === prev.id
+            && row.title === prev.title
+            && row.link === prev.link
+            && row.summary === prev.summary
+            && row.published === prev.published
+    })
+}
+
 async function main(): Promise<void> {
     const config = await loadConfig()
     await mkdir(FEED_DIR, { recursive: true })
@@ -29,11 +41,16 @@ async function main(): Promise<void> {
             }
             const path = new URL(`${source.id}.json`, FEED_DIR)
             const oldFeed = await loadCache(path)
+            const entries = accumulate(cache.entries, oldFeed, config.limit)
+            if (oldFeed && sameEntries(entries, oldFeed.entries)) {
+                console.log(`[OK] ${source.id}: feed 无变化，跳过写入（${entries.length} 条）`)
+                continue
+            }
             const feed: FeedFile = {
                 sourceId: source.id,
                 title: source.title,
                 updated: new Date().toISOString(),
-                entries: accumulate(cache.entries, oldFeed, config.limit),
+                entries,
             }
             await writeJson(path, feed)
             console.log(`[OK] ${source.id}: feed 累计 ${feed.entries.length} 条`)
