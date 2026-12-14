@@ -36,10 +36,10 @@ const entries = groups
         {entries.map((entry, index) => (
             <Fragment>
                 {(index === 0 || formatDate(entry.published, DAY) !== formatDate(entries[index - 1].published, DAY)) && (
-                    <h2 class="mb-3 mt-8 text-sm font-semibold opacity-60">{formatDate(entry.published, DAY)}</h2>
+                    <h2 class="mb-6 mt-12 text-sm font-semibold opacity-60">{formatDate(entry.published, DAY)}</h2>
                 )}
                 <article class="mb-4 flex gap-4 border-b border-base-200 pb-4 entry magazine">
-                    <div class="h-20 w-28 shrink-0 rounded border border-base-300 bg-base-200"></div>
+                    <div class="h-20 w-32 shrink-0 rounded border border-base-300 bg-base-200"></div>
                     <div class="min-w-0">
                         <a href={entry.link} class="block text-lg font-semibold hover:underline" target="_blank" rel="noreferrer">{entry.title}</a>
                         <div class="mt-1 text-xs opacity-60">{entry.source} / {formatDate(entry.published, TIME)}</div>
