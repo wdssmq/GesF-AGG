@@ -24,7 +24,7 @@ const { groups, active } = Astro.props;
     </div>
     <aside class="feeds-panel absolute inset-y-0 left-0 w-64 bg-base-100 p-4 shadow-xl">
         <div class="mb-4 flex items-center justify-between gap-2">
-            <h2 class="truncate text-sm font-semibold">GesF-Agg</h2>
+            <h2 class="truncate text-sm font-semibold"><a href="/" title="GesF-Agg">GesF-Agg</a></h2>
             <div class="feeds-pin-button" data-pin-wrap>
                 <button
                     type="button"
@@ -45,11 +45,16 @@ const { groups, active } = Astro.props;
                 <div class="mb-1 text-xs opacity-60">{group.title}</div>
                 {group.sources.map(source => (
                     <a
-                        href="javascript:;"
+                        href={`/source/${source.sourceId}/`}
                         class:list={[
                             'block rounded px-2 py-1 text-sm hover:bg-base-200',
-                            { active: active === source.sourceId },
+                            active === source.sourceId && 'active bg-base-200 font-semibold',
                         ]}
+                        aria-current={
+                            active === source.sourceId
+                                ? 'page'
+                                : undefined
+                        }
                     >
                         {source.title}
                     </a>

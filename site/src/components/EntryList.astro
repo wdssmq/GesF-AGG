@@ -3,9 +3,10 @@ import type { GroupedFeed } from '@site/src/data/load.ts'
 
 interface Props {
     groups: GroupedFeed[]
+    title?: string
 }
 
-const { groups } = Astro.props
+const { groups, title = 'All' } = Astro.props
 
 const DAY = { month: 'short', day: 'numeric' } as const
 const TIME = { hour: '2-digit', minute: '2-digit' } as const
@@ -29,7 +30,7 @@ const entries = groups
 <main class="min-h-screen bg-base-100 ml-13 mt-17">
     <div class="mx-auto w-full sm:max-w-154 md:max-w-190 lg:max-w-232">
         <header class="mb-8 flex items-center justify-between">
-            <h1 class="text-3xl font-bold">All</h1>
+            <h1 class="text-3xl font-bold">{title}</h1>
             <span class="text-sm opacity-60">{entries.length} entries</span>
         </header>
         {entries.map((entry, index) => (

@@ -1,0 +1,30 @@
+---
+import EntryList from '@site/src/components/EntryList.astro'
+import SourceSidebar from '@site/src/components/SourceSidebar.astro'
+import { getGroupedFeeds, loadSourceConfig } from '@site/src/data/load.ts'
+import BaseLayout from '@site/src/layouts/BaseLayout.astro'
+
+export async function getStaticPaths() {
+    const config = await loadSourceConfig()
+    return config.groups.flatMap(group =>
+        group.sources.map(source => ({
+            params: { id: source.id },
+        })),
+    )
+}
+
+const id = Astro.params.id ?? ''
+const groups = await getGroupedFeeds()
+const currentGroups = groups
+    .map(group => ({
+        ...group,
+        sources: group.sources.filter(source => source.sourceId === id),
+    }))
+    .filter(group => group.sources.length > 0)
+const title = currentGroups[0]?.sources[0]?.title ?? id
+---
+
+<BaseLayout title={title}>
+    <SourceSidebar groups={groups} active={id} />
+    <EntryList groups={currentGroups} title={title} />
+</BaseLayout>
