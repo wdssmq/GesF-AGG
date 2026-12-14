@@ -3,7 +3,9 @@
     "compilerOptions": {
         "paths": {
             "@/*": ["./src/*"],
-            "@site/src/*": ["./src/*"]
+            "@site/src/*": ["./src/*"],
+            "@data/*": ["../data/*"],
+            "@fetcher/*": ["../fetcher/*"]
         }
     },
     "include": [
