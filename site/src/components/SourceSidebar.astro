@@ -1,0 +1,126 @@
+---
+import type { GroupedFeed } from '@site/src/data/load.ts'
+import PanelIcon from '@site/src/components/PanelIcon.astro'
+
+interface Props {
+    groups: GroupedFeed[]
+    active?: string
+}
+const { groups, active } = Astro.props;
+---
+
+<div
+    class="feeds-sidebar fixed inset-y-0 left-0 z-502 w-13"
+    data-sidebar
+    data-pinned="false"
+    data-hidden="false"
+>
+    <div
+        class="feeds-hover-bar absolute inset-y-0 left-0 flex w-13 justify-center pt-4 text-base-content/60 transition-opacity"
+        data-hover-bar
+        aria-hidden="false"
+    >
+        <PanelIcon size={20} />
+    </div>
+    <aside class="feeds-panel absolute inset-y-0 left-0 w-64 bg-base-100 p-4 shadow-xl">
+        <div class="mb-4 flex items-center justify-between gap-2">
+            <h2 class="truncate text-sm font-semibold">GesF-Agg</h2>
+            <div class="feeds-pin-button" data-pin-wrap>
+                <button
+                    type="button"
+                    class="flex h-6 w-6 items-center justify-center rounded text-base-content/60 hover:bg-base-200 hover:text-base-content"
+                    data-pin
+                    aria-label="Pin sidebar"
+                    aria-pressed="false"
+                >
+                    <PanelIcon size={16} />
+                </button>
+            </div>
+        </div>
+        <h2 class="mb-3 text-xs font-semibold uppercase tracking-widest opacity-60">
+            Feeds
+        </h2>
+        {groups.map(group => (
+            <div class="mb-4">
+                <div class="mb-1 text-xs opacity-60">{group.title}</div>
+                {group.sources.map(source => (
+                    <a
+                        href="javascript:;"
+                        class:list={[
+                            'block rounded px-2 py-1 text-sm hover:bg-base-200',
+                            { active: active === source.sourceId },
+                        ]}
+                    >
+                        {source.title}
+                    </a>
+                ))}
+            </div>
+        ))}
+    </aside>
+</div>
+
+<script>
+    const sidebar = document.querySelector("[data-sidebar]") as HTMLElement;
+    const hoverBar = sidebar.querySelector("[data-hover-bar]") as HTMLElement;
+    const pinWrap = sidebar.querySelector("[data-pin-wrap]") as HTMLElement;
+    const pinButton = sidebar.querySelector("[data-pin]") as HTMLButtonElement;
+
+    // hovering 只表示临时悬停；wasAway 记录鼠标是否离开过，用来解除强制隐藏。
+    let hovering = false;
+    let wasAway = true;
+
+    // 侧栏可见包含临时悬停、键盘聚焦和用户固定三种情形。
+    function isVisible() {
+        return (
+            sidebar.dataset.hidden !== "true" &&
+            (sidebar.dataset.pinned === "true" ||
+                hovering ||
+                sidebar.contains(document.activeElement))
+        );
+    }
+
+    // pin 按钮沿用 Feedly 的可见/动画状态约定，并始终描述当前可执行动作。
+    function syncPinButton() {
+        const visible = isVisible();
+        // 控制按钮文字
+        const buttonText =
+            sidebar.dataset.pinned === "true" ? "Hide sidebar" : "Pin sidebar";
+        pinButton.setAttribute("aria-label", buttonText);
+        pinButton.setAttribute("title", buttonText);
+    }
+
+    // 取消固定时强制隐藏侧栏，固定时恢复显示。
+    function setPin(pinned: boolean) {
+        sidebar.dataset.pinned = String(pinned);
+        sidebar.dataset.hidden = pinned ? "false" : "true";
+        hoverBar.setAttribute("aria-hidden", String(pinned));
+        pinButton.setAttribute("aria-pressed", String(pinned));
+        syncPinButton();
+    }
+
+    // 点击只切换固定状态；取消固定由 setPin 强制隐藏。
+    pinButton.addEventListener("click", () => {
+        setPin(sidebar.dataset.pinned !== "true");
+    });
+
+    // 鼠标进入时开始临时悬停，离开时结束临时悬停。
+    sidebar.addEventListener("mouseenter", () => {
+        hovering = true;
+        if (wasAway) {
+            sidebar.dataset.hidden = "false";
+        }
+        syncPinButton();
+    });
+
+    // 离开侧栏只结束临时悬停；强制隐藏要等下一次进入才解除。
+    sidebar.addEventListener("mouseleave", () => {
+        hovering = false;
+        wasAway = true;
+        syncPinButton();
+    });
+
+    // 键盘焦点与鼠标悬停共用同一套可见性判断。
+    sidebar.addEventListener("focusin", syncPinButton);
+    sidebar.addEventListener("focusout", syncPinButton);
+    syncPinButton();
+</script>

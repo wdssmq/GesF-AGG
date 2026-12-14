@@ -1,7 +1,13 @@
 ---
+import EntryList from '@site/src/components/EntryList.astro'
+import SourceSidebar from '@site/src/components/SourceSidebar.astro'
+import { getGroupedFeeds } from '@site/src/data/load.ts'
 import BaseLayout from '@site/src/layouts/BaseLayout.astro'
+
+const groups = await getGroupedFeeds()
 ---
 
-<BaseLayout title="Index Title">
-    <button class="btn">Hello daisyUI</button>
+<BaseLayout title="GesF-Agg">
+    <SourceSidebar groups={groups} />
+    <EntryList groups={groups} />
 </BaseLayout>

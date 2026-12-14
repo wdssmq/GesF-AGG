@@ -1,0 +1,30 @@
+.feeds-sidebar .feeds-panel {
+    transform: translateX(-100%);
+    transition: transform 200ms ease;
+}
+
+.feeds-sidebar:hover .feeds-panel,
+.feeds-sidebar:focus-within .feeds-panel,
+.feeds-sidebar[data-pinned='true'] .feeds-panel {
+    transform: translateX(0);
+}
+
+.feeds-sidebar[data-pinned='true'] .feeds-hover-bar {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.feeds-sidebar[data-hidden='true']:hover .feeds-panel,
+.feeds-sidebar[data-hidden='true']:focus-within .feeds-panel {
+    transform: translateX(-100%);
+}
+
+
+.feeds-sidebar .feeds-pin-button {
+    transform: translateX(-4px);
+    transition: transform 150ms ease;
+}
+
+.feeds-sidebar[data-pinned='true'] .feeds-pin-button {
+    transform: translateX(4px);
+}

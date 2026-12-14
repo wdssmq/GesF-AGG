@@ -1,0 +1,51 @@
+---
+import type { GroupedFeed } from '@site/src/data/load.ts'
+
+interface Props {
+    groups: GroupedFeed[]
+}
+
+const { groups } = Astro.props
+
+const DAY = { month: 'short', day: 'numeric' } as const
+const TIME = { hour: '2-digit', minute: '2-digit' } as const
+
+function formatDate(value: string, options: Intl.DateTimeFormatOptions) {
+    if (!value) {
+        return ''
+    }
+    return new Date(value).toLocaleDateString('zh-CN', options)
+}
+
+function cleanSummary(value: string) {
+    return value.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim()
+}
+
+const entries = groups
+    .flatMap(group => group.sources.flatMap(source => source.entries.map(entry => ({ ...entry, source: source.title }))))
+    .sort((a, b) => b.published.localeCompare(a.published))
+---
+
+<main class="min-h-screen min-w-0 flex-1 bg-base-100 px-6 pb-16 pt-10 lg:pl-16">
+    <div class="mx-auto max-w-156">
+        <header class="mb-8 flex items-center justify-between">
+            <h1 class="text-3xl font-bold">All</h1>
+            <span class="text-sm opacity-60">{entries.length} entries</span>
+        </header>
+        {entries.map((entry, index) => (
+            <Fragment>
+                {(index === 0 || formatDate(entry.published, DAY) !== formatDate(entries[index - 1].published, DAY)) && (
+                    <h2 class="mb-3 mt-8 text-sm font-semibold opacity-60">{formatDate(entry.published, DAY)}</h2>
+                )}
+                <article class="mb-4 flex gap-4 border-b border-base-200 pb-4">
+                    <div class="h-20 w-28 shrink-0 rounded border border-base-300 bg-base-200"></div>
+                    <div class="min-w-0">
+                        <a href={entry.link} class="block text-lg font-semibold hover:underline" target="_blank" rel="noreferrer">{entry.title}</a>
+                        <div class="mt-1 text-xs opacity-60">{entry.source} / {formatDate(entry.published, TIME)}</div>
+                        <p class="mt-1 line-clamp-2 text-sm opacity-80">{cleanSummary(entry.summary) || '暂无摘要'}</p>
+                    </div>
+                </article>
+            </Fragment>
+        ))}
+    </div>
+</main>

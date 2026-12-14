@@ -1,8 +1,11 @@
 import { readFile } from 'node:fs/promises'
-import type { FeedFile, SourceConfig } from '../../../fetcher/src/types.ts'
+import { basename, resolve } from 'node:path'
+import process from 'node:process'
+import type { FeedFile, SourceConfig } from '@fetcher/src/types.ts'
 
-const CONFIG = new URL('../../../fetcher/sources.conf.json', import.meta.url)
-const FEED_DIR = new URL('../../../data/feed/', import.meta.url)
+const ROOT = basename(process.cwd()) === 'site' ? '..' : '.'
+const CONFIG = resolve(ROOT, 'fetcher/sources.conf.json')
+const FEED_DIR = resolve(ROOT, 'data/feed')
 
 export interface GroupedFeed {
     id: string
@@ -16,7 +19,7 @@ export async function loadSourceConfig(): Promise<SourceConfig> {
 
 export async function loadFeed(id: string): Promise<FeedFile | null> {
     try {
-        return JSON.parse(await readFile(new URL(`${id}.json`, FEED_DIR), 'utf8')) as FeedFile
+        return JSON.parse(await readFile(resolve(FEED_DIR, `${id}.json`), 'utf8')) as FeedFile
     } catch {
         return null
     }
