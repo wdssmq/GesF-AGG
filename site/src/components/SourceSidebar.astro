@@ -67,8 +67,17 @@ const { groups, active } = Astro.props;
 <script>
     const sidebar = document.querySelector("[data-sidebar]") as HTMLElement;
     const hoverBar = sidebar.querySelector("[data-hover-bar]") as HTMLElement;
-    const pinWrap = sidebar.querySelector("[data-pin-wrap]") as HTMLElement;
+    // const pinWrap = sidebar.querySelector("[data-pin-wrap]") as HTMLElement;
     const pinButton = sidebar.querySelector("[data-pin]") as HTMLButtonElement;
+
+    // pin 状态写入 localStorage，页面跳转后保持固定状态。
+    const PIN_KEY = "gesf-agg-sidebar-pinned";
+    function readPin() {
+        try { return localStorage.getItem(PIN_KEY) === "true"; } catch { return false; }
+    }
+    function writePin(pinned: boolean) {
+        try { localStorage.setItem(PIN_KEY, String(pinned)); } catch { /* 存储不可用时忽略 */ }
+    }
 
     // hovering 只表示临时悬停；wasAway 记录鼠标是否离开过，用来解除强制隐藏。
     let hovering = false;
@@ -94,12 +103,13 @@ const { groups, active } = Astro.props;
         pinButton.setAttribute("title", buttonText);
     }
 
-    // 取消固定时强制隐藏侧栏，固定时恢复显示。
+    // 切换固定状态时同步界面并保存到 localStorage。
     function setPin(pinned: boolean) {
         sidebar.dataset.pinned = String(pinned);
         sidebar.dataset.hidden = pinned ? "false" : "true";
         hoverBar.setAttribute("aria-hidden", String(pinned));
         pinButton.setAttribute("aria-pressed", String(pinned));
+        writePin(pinned);
         syncPinButton();
     }
 
@@ -127,5 +137,9 @@ const { groups, active } = Astro.props;
     // 键盘焦点与鼠标悬停共用同一套可见性判断。
     sidebar.addEventListener("focusin", syncPinButton);
     sidebar.addEventListener("focusout", syncPinButton);
-    syncPinButton();
+    if (readPin()) {
+        setPin(true);
+    } else {
+        syncPinButton();
+    }
 </script>
