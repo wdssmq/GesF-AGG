@@ -40,15 +40,17 @@ async function main(): Promise<void> {
                 continue
             }
             const path = new URL(`${source.id}.json`, FEED_DIR)
-            const oldFeed = await loadCache(path)
+            const oldFeed = await loadCache(path) as FeedFile | null
+            const sourceUrl = source.homepage ?? source.url
             const entries = accumulate(cache.entries, oldFeed, config.limit)
-            if (oldFeed && sameEntries(entries, oldFeed.entries)) {
+            if (oldFeed && oldFeed.sourceUrl === sourceUrl && sameEntries(entries, oldFeed.entries)) {
                 console.log(`[OK] ${source.id}: feed 无变化，跳过写入（${entries.length} 条）`)
                 continue
             }
             const feed: FeedFile = {
                 sourceId: source.id,
                 title: source.title,
+                sourceUrl,
                 updated: new Date().toISOString(),
                 entries,
             }

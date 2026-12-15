@@ -9,6 +9,7 @@
                     "id": "blog-wdssmq",
                     "title": "沉冰浮水的博客",
                     "url": "https://www.wdssmq.com/feed.php",
+                    "homepage": "https://www.wdssmq.com",
                     "format": "rss"
                 }
             ]
@@ -33,6 +34,7 @@
                     "id": "bilibili-wdssmq",
                     "title": "沉冰浮水@bilibili",
                     "url": "https://demo.wdssmq.com/feed.php?oddLater&uid=44744006",
+                    "homepage": "https://space.bilibili.com/44744006",
                     "format": "rss"
                 }
             ]

@@ -4,6 +4,7 @@ export interface SourceItem {
     id: string
     title: string
     url: string
+    homepage?: string
     format: SourceFormat
 }
 
@@ -33,5 +34,7 @@ export interface SourceCache {
     entries: CacheEntry[]
 }
 
-/** 累计去重后的 feed，结构与 cache 相同，按来源独立成文件 */
-export type FeedFile = SourceCache
+/** 累计去重后的 feed，在 cache 基础上记录来源主页链接，按来源独立成文件 */
+export interface FeedFile extends SourceCache {
+    sourceUrl: string
+}
