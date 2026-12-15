@@ -35,6 +35,8 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Fetch feeds
+        env:
+          CNB_TOKEN: ${{ secrets.CNB_TOKEN }}
         run: pnpm -C fetcher build
 
       - name: Commit feed updates
