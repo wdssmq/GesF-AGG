@@ -47,6 +47,7 @@ const { groups, active } = Astro.props;
                             'block rounded px-2 py-1 text-sm hover:bg-base-200',
                             active === source.sourceId && 'active bg-base-200 font-semibold',
                         ]}
+                        title={source.title}
                         aria-current={
                             active === source.sourceId
                                 ? 'page'
