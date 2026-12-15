@@ -1,0 +1,225 @@
+{
+    "sourceId": "cnb-wdssmq",
+    "title": "wdssmq (沉冰浮水)@cnb",
+    "sourceUrl": "https://cnb.cool/u/wdssmq",
+    "updated": "2026-12-15T08:57:36.492Z",
+    "entries": [
+        {
+            "id": "2121275418380865536",
+            "title": "GesF-Lib/git-tutorial",
+            "link": "https://cnb.cool/GesF-Lib/git-tutorial",
+            "summary": "水水的 Git 教程；",
+            "published": "2026-12-14T08:08:45Z"
+        },
+        {
+            "id": "2114211961453326336",
+            "title": "zblogcn/developer-application",
+            "link": "https://cnb.cool/zblogcn/developer-application",
+            "summary": "Z-BlogPHP 开发者申请……",
+            "published": "2026-12-12T01:44:20Z"
+        },
+        {
+            "id": "2109928105192374272",
+            "title": "GesF-Lib/zbp-dev-publish",
+            "link": "https://cnb.cool/GesF-Lib/zbp-dev-publish",
+            "summary": "Z-BlogPHP 各种测试版打包发布",
+            "published": "2026-12-11T08:45:35Z"
+        },
+        {
+            "id": "2125502300252274688",
+            "title": "zblogcn/docs-zblogcn",
+            "link": "https://cnb.cool/zblogcn/docs-zblogcn",
+            "summary": "Z-Blog 文档镜像",
+            "published": "2026-12-10T17:00:28Z"
+        },
+        {
+            "id": "2120546147622449152",
+            "title": "GesF-Lib/zbp-site-deploy",
+            "link": "https://cnb.cool/GesF-Lib/zbp-site-deploy",
+            "summary": "在 cnb.cool 云服务器中快速部署 Z-BlogPHP 站点用于测试",
+            "published": "2026-12-10T16:21:21Z"
+        },
+        {
+            "id": "2130636326510841856",
+            "title": "GesF-Lib/blog-astro",
+            "link": "https://cnb.cool/GesF-Lib/blog-astro",
+            "summary": "",
+            "published": "2026-12-09T12:12:11Z"
+        },
+        {
+            "id": "2120159803426697216",
+            "title": "GesF-Lib/zbp-app-review",
+            "link": "https://cnb.cool/GesF-Lib/zbp-app-review",
+            "summary": "自动评审 Z-BlogPHP APP 项目",
+            "published": "2026-12-08T12:29:39Z"
+        },
+        {
+            "id": "2078695076738121728",
+            "title": "ytecn/docs-zblogphp",
+            "link": "https://cnb.cool/ytecn/docs-zblogphp",
+            "summary": "从零开始学习 Z-Blog 主题开发，支持社区共建。Z-Blog PHP 网站开发课程教学资源平台，涵盖环境搭建、后台管理、主题开发、插件配置、代码示例、SEO 优化等内容，配套完整的教学教案与速查参考手册，适合 PHP 初学者及 Z-Blog 开发者系统学习。",
+            "published": "2026-12-07T13:13:42Z"
+        },
+        {
+            "id": "2036330085801910272",
+            "title": "ytecn/webbook",
+            "link": "https://cnb.cool/ytecn/webbook",
+            "summary": "《Web前端开发 - AI协同与全栈架构工程实战》本教材专为零基础人群学习Web前端开发而设计，全面融合大语言模型AI辅助编码与CMS建站程序，旨在帮助学习者从零基础跨越到现代全栈架构工程实战。",
+            "published": "2026-12-06T05:53:37Z"
+        },
+        {
+            "id": "2104568440169566208",
+            "title": "GesF-Lib/npc-zbp-dev",
+            "link": "https://cnb.cool/GesF-Lib/npc-zbp-dev",
+            "summary": "为 cnb.cool 托管的 Z-BlogPHP 应用部署打包及代码质量规范的流水线配置",
+            "published": "2026-12-05T16:46:04Z"
+        },
+        {
+            "id": "2109309128966807552",
+            "title": "GesF-Lib/HelloZBlog",
+            "link": "https://cnb.cool/GesF-Lib/HelloZBlog",
+            "summary": "Z-BlogPHP 插件开发演示",
+            "published": "2026-12-05T16:36:38Z"
+        },
+        {
+            "id": "2129240772323377152",
+            "title": "GesF-Lib/zbp-app-lint",
+            "link": "https://cnb.cool/GesF-Lib/zbp-app-lint",
+            "summary": "wdssmq/zbp-app-lint 的 cnb 版",
+            "published": "2026-12-05T16:08:56Z"
+        },
+        {
+            "id": "2107428551510589440",
+            "title": "ytecn/zblog-agent-skills",
+            "link": "https://cnb.cool/ytecn/zblog-agent-skills",
+            "summary": "面向 AI 编码助手的 Z-BlogPHP 开发技能。覆盖项目识别、主题、插件、模板、Hook、数据库、API、后台和安全开发。",
+            "published": "2026-12-02T06:29:08Z"
+        },
+        {
+            "id": "2111800680117084160",
+            "title": "GesF-Lib/NPBox",
+            "link": "https://cnb.cool/GesF-Lib/NPBox",
+            "summary": "Windows 下搭建 Nginx + PHP 环境的脚本工具；",
+            "published": "2026-11-18T16:57:04Z"
+        },
+        {
+            "id": "2121536671400824832",
+            "title": "GesF-Lib/Gif-Cut",
+            "link": "https://cnb.cool/GesF-Lib/Gif-Cut",
+            "summary": "Solid + Vite 实现的 gif 编辑工具",
+            "published": "2026-11-18T08:31:26Z"
+        },
+        {
+            "id": "2121217445427380224",
+            "title": "GesF-Lib/see-skill",
+            "link": "https://cnb.cool/GesF-Lib/see-skill",
+            "summary": "使用技能连接 S.EE 图床服务（原 SM.MS）",
+            "published": "2026-11-17T14:10:26Z"
+        },
+        {
+            "id": "2120934642195107840",
+            "title": "ytecn/zbp-site-deploy",
+            "link": "https://cnb.cool/ytecn/zbp-site-deploy",
+            "summary": "Z-BlogPHP 测试站一键部署",
+            "published": "2026-11-13T17:22:42Z"
+        },
+        {
+            "id": "2120920211569741824",
+            "title": "ytecn/zbp-23333",
+            "link": "https://cnb.cool/ytecn/zbp-23333",
+            "summary": "Z-BlogPHP 测试站",
+            "published": "2026-11-12T17:32:45Z"
+        },
+        {
+            "id": "2120495141048020992",
+            "title": "ytecn/ytecn-ai-coder",
+            "link": "https://cnb.cool/ytecn/ytecn-ai-coder",
+            "summary": "校园社团网站演示，学习开发校园社团网站主题，包括需求分析、基础主题开发、功能完善等内容。",
+            "published": "2026-11-11T14:37:59Z"
+        },
+        {
+            "id": "2119016464678379520",
+            "title": "ytecn/SuperEditor",
+            "link": "https://cnb.cool/ytecn/SuperEditor",
+            "summary": "SuperEditor",
+            "published": "2026-11-07T10:45:34Z"
+        },
+        {
+            "id": "2118687130979368960",
+            "title": "ytecn/theme-demo-video",
+            "link": "https://cnb.cool/ytecn/theme-demo-video",
+            "summary": "把你的zblog主题变成动画视频（MP4）。 全程代码渲染出片，不调用任何 AI 视频生成模型。",
+            "published": "2026-11-06T12:52:25Z"
+        },
+        {
+            "id": "2118682623622922240",
+            "title": "ytecn/video",
+            "link": "https://cnb.cool/ytecn/video",
+            "summary": "制作产品功能介绍视频的 AI 助手：把你的图片、文案变成动画视频（MP4）。 全程代码渲染出片，不调用任何 AI 视频生成模型。",
+            "published": "2026-11-06T12:31:15Z"
+        },
+        {
+            "id": "2117212410130165760",
+            "title": "GesF-Lib/Card-Cast",
+            "link": "https://cnb.cool/GesF-Lib/Card-Cast",
+            "summary": "轮播名片生成器",
+            "published": "2026-11-02T11:36:28Z"
+        },
+        {
+            "id": "2114327460229885952",
+            "title": "ytecn/ytecn_ai_auto",
+            "link": "https://cnb.cool/ytecn/ytecn_ai_auto",
+            "summary": "ytecn_ai_auto",
+            "published": "2026-10-25T12:07:20Z"
+        },
+        {
+            "id": "2113259674732122112",
+            "title": "ytecn/php",
+            "link": "https://cnb.cool/ytecn/php",
+            "summary": "主题和插件",
+            "published": "2026-10-22T14:56:13Z"
+        },
+        {
+            "id": "2106431791434694656",
+            "title": "ytecn/zblog-interfaces",
+            "link": "https://cnb.cool/ytecn/zblog-interfaces",
+            "summary": "zblog接口插件案例",
+            "published": "2026-10-18T12:12:02Z"
+        },
+        {
+            "id": "2094032119489908736",
+            "title": "ytecn/zblog-article-publisher",
+            "link": "https://cnb.cool/ytecn/zblog-article-publisher",
+            "summary": "一个通用 Agent 技能（Agent Skill）：用对话把文章发布到你的 Z-BlogPHP 博客。任何支持 SKILL.md 规范的 AI 编程助手（Claude Code、Trae、Codex 等）都可使用。支持 2 类任务，共用一套登录、配图、发布、验证流程。",
+            "published": "2026-10-16T14:26:04Z"
+        },
+        {
+            "id": "2100139162863120384",
+            "title": "GesF-Lib/market",
+            "link": "https://cnb.cool/GesF-Lib/market",
+            "summary": "聚合该组织下插件仓库到自身plugins目录下\n依据plugins目录下插件目录生成插件数据源",
+            "published": "2026-09-30T03:57:04Z"
+        },
+        {
+            "id": "2104578402214625280",
+            "title": "GesF-Lib/zbp-app-pack",
+            "link": "https://cnb.cool/GesF-Lib/zbp-app-pack",
+            "summary": "wdssmq/zbp-app-pack 的 Fork",
+            "published": "2026-09-29T03:54:22Z"
+        },
+        {
+            "id": "2093716732057788416",
+            "title": "ytecn/gen-cert",
+            "link": "https://cnb.cool/ytecn/gen-cert",
+            "summary": "本地SSL证书生成、HTTPS证书、自签证书、自定义域名证书、Nginx证书、Windows生成SSL证书、无需OpenSSL",
+            "published": "2026-09-07T09:13:02Z"
+        },
+        {
+            "id": "2087724482097238016",
+            "title": "ytecn/ytecn",
+            "link": "https://cnb.cool/ytecn/ytecn",
+            "summary": "",
+            "published": "2026-08-13T02:15:17Z"
+        }
+    ]
+}
