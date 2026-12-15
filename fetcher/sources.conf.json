@@ -23,6 +23,12 @@
                     "title": "wdssmq (沉冰浮水)@github",
                     "url": "https://github.com/wdssmq",
                     "format": "github_events"
+                },
+                {
+                    "id": "cnb-wdssmq",
+                    "title": "wdssmq (沉冰浮水)@cnb",
+                    "url": "https://cnb.cool/u/wdssmq",
+                    "format": "cnb_repos"
                 }
             ]
         },
