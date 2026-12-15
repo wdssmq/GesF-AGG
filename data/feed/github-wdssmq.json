@@ -1,8 +1,15 @@
 {
     "sourceId": "github-wdssmq",
     "title": "wdssmq (沉冰浮水)@github",
-    "updated": "2026-12-14T14:34:12.841Z",
+    "updated": "2026-12-15T07:40:08.575Z",
     "entries": [
+        {
+            "id": "30193339029",
+            "title": "wdssmq/GesF-AGG",
+            "link": "https://github.com/wdssmq/GesF-AGG",
+            "summary": "用来记录和聚合各种折腾的东西，代码，文章或视频什么的…",
+            "published": "2026-12-14T14:37:16Z"
+        },
         {
             "id": "30137413748",
             "title": "wdssmq/daisyui-astro-rpzohb",

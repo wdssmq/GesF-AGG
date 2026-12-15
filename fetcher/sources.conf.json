@@ -2,6 +2,18 @@
     "limit": 100,
     "groups": [
         {
+            "id": "article",
+            "title": "文章",
+            "sources": [
+                {
+                    "id": "blog-wdssmq",
+                    "title": "沉冰浮水的博客",
+                    "url": "https://www.wdssmq.com/feed.php",
+                    "format": "rss"
+                }
+            ]
+        },
+        {
             "id": "code",
             "title": "代码",
             "sources": [
