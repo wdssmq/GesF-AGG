@@ -30,7 +30,13 @@ function toTimestamp(value: string) {
 }
 
 const entries = groups
-    .flatMap(group => group.sources.flatMap(source => source.entries.map(entry => ({ ...entry, source: source.title }))))
+    .flatMap(group => group.sources.flatMap(source => source.entries.map(entry => ({
+        ...entry,
+        source: {
+            title: source.title,
+            url: source.sourceUrl,
+        },
+    }))))
     .sort((a, b) => toTimestamp(b.published) - toTimestamp(a.published))
 ---
 
@@ -49,7 +55,9 @@ const entries = groups
                     <div class="h-20 w-32 shrink-0 rounded border border-base-300 bg-base-200"></div>
                     <div class="min-w-0">
                         <a href={entry.link} title={entry.title} class="block text-lg font-semibold hover:underline" target="_blank">{entry.title}</a>
-                        <div class="mt-1 text-xs opacity-60">{entry.source} / {formatDate(entry.published, TIME)}</div>
+                        <div class="mt-1 text-xs opacity-60">
+                            <a href={entry.source.url} title={entry.source.title} target="_blank" class="hover:underline">{entry.source.title}</a> / {formatDate(entry.published, TIME)}
+                        </div>
                         <p class="mt-1 line-clamp-2 text-sm opacity-80">{cleanSummary(entry.summary) || '暂无摘要'}</p>
                     </div>
                 </article>
