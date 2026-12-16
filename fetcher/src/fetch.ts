@@ -1,4 +1,6 @@
 import { mkdir } from 'node:fs/promises'
+import { conf } from './conf.ts'
+import { getRemoteCache, putRemoteCache } from './lib/db.ts'
 import { fetchCnb, parseCnb } from './fetch-cnb.ts'
 import { fetchGithub, parseGithub } from './fetch-github.ts'
 import { DATA_DIR, isCacheExpired, loadCache, loadConfig, writeJson } from './lib/lib.ts'
@@ -23,7 +25,11 @@ async function main(): Promise<void> {
     for (const group of config.groups) {
         for (const source of group.sources) {
             const path = new URL(`${source.id}.json`, CACHE_DIR)
-            const previous = await loadCache(path)
+            let previous = await loadCache(path)
+            if (!previous && conf.useDb) {
+                previous = await getRemoteCache(source.id)
+                if (previous) console.log(`[i] ${source.id}: 远程 cache 命中`)
+            }
             if (previous && !isCacheExpired(previous, config.intervalHours)) {
                 console.log(`[i] ${source.id}: cache 未过期，跳过`)
                 continue
@@ -45,6 +51,7 @@ async function main(): Promise<void> {
                 entries: rows,
             }
             await writeJson(path, cache)
+            if (conf.useDb) await putRemoteCache(source.id, cache)
             console.log(`[OK] ${source.id}: 拉取 ${rows.length} 条`)
         }
     }

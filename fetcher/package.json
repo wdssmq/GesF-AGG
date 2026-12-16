@@ -4,7 +4,7 @@
   "version": "0.0.1",
   "private": true,
   "scripts": {
-    "build": "node src/fetch.ts && node src/feed.ts"
+    "build": "node --env-file-if-exists=.env src/fetch.ts && node --env-file-if-exists=.env src/feed.ts"
   },
   "dependencies": {
     "fast-xml-parser": "^5.3.3"

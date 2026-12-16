@@ -1,6 +1,7 @@
 .codebuddy/plans
 .history
 .stash
+.env
 
 # build output
 dist/
