@@ -45,6 +45,7 @@ alwaysApply: true
 
 - 工作区有变更但是还没进入 git 暂存，将未提交的变更加入 `.stash/` 目录；
 - 每次创建一个新的不重复的 `.stash/stash-${n}` 目录放置当前变更备份；
+- `.stash/stash-${n}/stash-doc.md` 文件记录备份的变更摘要；
 - `.stash/` 目录应该被 .gitignore 忽略，确保 `git status --short` 内不含 `.stash/`；
 - 执行 `git reset --hard` 恢复工作区；
 - 恢复「空状态」起点实现新功能，确保新功能实现中不涉及已经备份的功能点，后续按用户要求恢复备份的功能单元；
