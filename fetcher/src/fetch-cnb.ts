@@ -1,3 +1,4 @@
+import { conf } from './conf.ts'
 import type { CacheEntry } from './types.ts'
 
 const API = 'https://api.cnb.cool'
@@ -17,7 +18,7 @@ interface CnbRepo {
 }
 
 export async function fetchCnb(url: string): Promise<CnbRepo[]> {
-    const token = process.env.CNB_TOKEN
+    const token = conf.cnbToken
     if (!token) throw new Error('CNB_TOKEN 未配置')
     const user = url.split('/').filter(Boolean).pop() ?? ''
     const res = await fetch(
