@@ -1,0 +1,92 @@
+{
+    "sourceId": "zbp-wdssmq",
+    "title": "沉冰浮水@Z-Blog 应用中心",
+    "sourceUrl": "https://app.zblogcn.com/?auth=6401c4a7-89cd-48f9-a68b-d6464d8c3bc8",
+    "updated": "2026-12-16T13:03:38.967Z",
+    "entries": [
+        {
+            "id": "zbp-54100",
+            "title": "「水水」开发工具箱",
+            "link": "https://app.zblogcn.com/?id=54100",
+            "summary": "开发相关的后台增强工具集",
+            "published": "2026-11-01T01:05:04+08:00"
+        },
+        {
+            "id": "zbp-9711",
+            "title": "「奇怪插件」稍后查看",
+            "link": "https://app.zblogcn.com/?id=9711",
+            "summary": "又名 LaterHub？？？",
+            "published": "2026-10-20T14:20:41+08:00"
+        },
+        {
+            "id": "zbp-1821",
+            "title": "看板娘-伊斯特瓦尔",
+            "link": "https://app.zblogcn.com/?id=1821",
+            "summary": "Live2D 看板娘",
+            "published": "2026-10-08T02:54:46+08:00"
+        },
+        {
+            "id": "zbp-15575",
+            "title": "一个 Z-BlogPHP 插件",
+            "link": "https://app.zblogcn.com/?id=15575",
+            "summary": "一个并不能证明什么的插件",
+            "published": "2026-09-28T11:48:05+08:00"
+        },
+        {
+            "id": "zbp-1873",
+            "title": "链接模块管理",
+            "link": "https://app.zblogcn.com/?id=1873",
+            "summary": "表单化管理导航、友情链接等",
+            "published": "2026-09-24T14:10:39+08:00"
+        },
+        {
+            "id": "zbp-53839",
+            "title": "「水水」Feed / RSS 美化",
+            "link": "https://app.zblogcn.com/?id=53839",
+            "summary": "Make Your RSS Beautiful!",
+            "published": "2026-09-11T11:22:53+08:00"
+        },
+        {
+            "id": "zbp-31464",
+            "title": "「水水」旧文章回顾",
+            "link": "https://app.zblogcn.com/?id=31464",
+            "summary": "按分类回顾旧文章",
+            "published": "2026-08-14T13:24:33+08:00"
+        },
+        {
+            "id": "zbp-53121",
+            "title": "「水水」网站地图",
+            "link": "https://app.zblogcn.com/?id=53121",
+            "summary": "网站地址（sitemap）插件",
+            "published": "2026-07-16T15:52:06+08:00"
+        },
+        {
+            "id": "zbp-1254",
+            "title": "「水水」开发者基础工具",
+            "link": "https://app.zblogcn.com/?id=1254",
+            "summary": "提升开发效率的工具集",
+            "published": "2026-05-20T01:25:53+08:00"
+        },
+        {
+            "id": "zbp-52771",
+            "title": "vditor 编辑器「Markdown」",
+            "link": "https://app.zblogcn.com/?id=52771",
+            "summary": "vditor 编辑器「Markdown」",
+            "published": "2026-05-08T23:50:20+08:00"
+        },
+        {
+            "id": "zbp-33766",
+            "title": "盤古之白",
+            "link": "https://app.zblogcn.com/?id=33766",
+            "summary": "為什麼你們就是不能加個空格呢？",
+            "published": "2026-05-08T23:49:47+08:00"
+        },
+        {
+            "id": "zbp-47359",
+            "title": "「水水」后台管理模板化",
+            "link": "https://app.zblogcn.com/?id=47359",
+            "summary": "重写后台管理逻辑，不改 UI",
+            "published": "2026-05-03T16:04:25+08:00"
+        }
+    ]
+}
