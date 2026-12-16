@@ -1,4 +1,6 @@
 import { mkdir } from 'node:fs/promises'
+import { conf } from './conf.ts'
+import { writeFeed } from './lib/db.ts'
 import { DATA_DIR, loadCache, loadConfig, writeJson } from './lib/lib.ts'
 import type { CacheEntry, FeedFile } from './types.ts'
 
@@ -56,6 +58,7 @@ async function main(): Promise<void> {
             }
             await writeJson(path, feed)
             console.log(`[OK] ${source.id}: feed 累计 ${feed.entries.length} 条`)
+            if (conf.useDb) await writeFeed(source, group.id, feed)
         }
     }
 }

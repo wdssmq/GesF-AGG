@@ -51,8 +51,8 @@ async function main(): Promise<void> {
                 entries: rows,
             }
             await writeJson(path, cache)
-            if (conf.useDb) await putRemoteCache(source.id, cache)
             console.log(`[OK] ${source.id}: 拉取 ${rows.length} 条`)
+            if (conf.useDb) await putRemoteCache(source.id, cache)
         }
     }
     console.log(`-----------`)
