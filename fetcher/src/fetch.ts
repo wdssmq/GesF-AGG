@@ -5,6 +5,7 @@ import { fetchCnb, parseCnb } from './fetch-cnb.ts'
 import { fetchGithub, parseGithub } from './fetch-github.ts'
 import { DATA_DIR, isCacheExpired, loadCache, loadConfig, writeJson } from './lib/lib.ts'
 import { fetchRss, parseRss } from './fetch-rss.ts'
+import { fetchZbp, parseZbp } from './fetch-zbp.ts'
 import type { CacheEntry, SourceCache, SourceItem } from './types.ts'
 
 const CACHE_DIR = new URL('cache/', DATA_DIR)
@@ -15,6 +16,9 @@ async function fetchEntries(source: SourceItem): Promise<CacheEntry[]> {
     }
     if (source.format === 'cnb_repos') {
         return parseCnb(await fetchCnb(source.url))
+    }
+    if (source.format === 'zbp_apps') {
+        return parseZbp(await fetchZbp(source.url))
     }
     return parseRss(await fetchRss(source.url), source.format)
 }

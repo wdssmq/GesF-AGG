@@ -1,4 +1,4 @@
-export type SourceFormat = 'rss' | 'atom' | 'json' | 'github_events' | 'cnb_repos'
+export type SourceFormat = 'rss' | 'atom' | 'json' | 'github_events' | 'cnb_repos' | 'zbp_apps'
 
 export interface SourceItem {
     id: string

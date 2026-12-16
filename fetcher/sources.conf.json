@@ -44,6 +44,18 @@
                     "format": "rss"
                 }
             ]
+        },
+        {
+            "id": "zbp",
+            "title": "Z-Blog 应用",
+            "sources": [
+                {
+                    "id": "zbp-wdssmq",
+                    "title": "沉冰浮水@Z-Blog 应用中心",
+                    "url": "https://app.zblogcn.com/?auth=6401c4a7-89cd-48f9-a68b-d6464d8c3bc8",
+                    "format": "zbp_apps"
+                }
+            ]
         }
     ]
 }
