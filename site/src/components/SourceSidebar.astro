@@ -1,5 +1,6 @@
 ---
 import type { GroupedFeed } from '@site/src/data/load.ts'
+import GithubIcon from '@site/src/components/GithubIcon.astro'
 import PanelIcon from '@site/src/components/PanelIcon.astro'
 
 interface Props {
@@ -22,7 +23,7 @@ const { groups, active } = Astro.props;
     >
         <PanelIcon size={20} />
     </div>
-    <aside class="feeds-panel absolute inset-y-0 left-0 w-64 bg-base-100 p-2 shadow-xl">
+    <aside class="feeds-panel absolute inset-y-0 left-0 flex w-64 flex-col bg-base-100 p-2 shadow-xl">
         <div class="mb-4 flex items-center justify-between gap-2 px-3 py-2 hover:bg-base-200 rounded">
             <h2 class="truncate text-sm font-semibold"><a href="/" title="GesF-Agg">GesF-Agg</a></h2>
             <div class="feeds-pin-button" data-pin-wrap>
@@ -59,6 +60,17 @@ const { groups, active } = Astro.props;
                 ))}
             </div>
         ))}
+
+        <a
+            href="https://github.com/wdssmq/GesF-AGG"
+            target="_blank"
+            class="mt-auto flex items-center gap-2 rounded px-3 py-2 text-sm text-base-content/60 hover:bg-base-200 hover:text-base-content"
+            aria-label="GitHub"
+            title="wdssmq/GesF-AGG"
+        >
+            <GithubIcon size={16} />
+            <span>GitHub</span>
+        </a>
     </aside>
 </div>
 
