@@ -19,6 +19,11 @@ function accumulate(fresh: CacheEntry[], old: FeedFile | null, limit: number): C
     return out.slice(0, limit)
 }
 
+function trimSummary(summary: string): string {
+    const at = summary.indexOf('<!--more-->')
+    return at === -1 ? summary : summary.slice(0, at).trimEnd()
+}
+
 function sameEntries(a: CacheEntry[], b: CacheEntry[]): boolean {
     if (a.length !== b.length) return false
     return a.every((row, index) => {
@@ -45,6 +50,7 @@ async function main(): Promise<void> {
             const oldFeed = await loadCache(path) as FeedFile | null
             const sourceUrl = source.homepage ?? source.url
             const entries = accumulate(cache.entries, oldFeed, config.limit)
+                .map(row => ({ ...row, summary: trimSummary(row.summary) }))
             if (oldFeed && oldFeed.sourceUrl === sourceUrl && sameEntries(entries, oldFeed.entries)) {
                 console.log(`[OK] ${source.id}: feed 无变化，跳过写入（${entries.length} 条）`)
                 continue
