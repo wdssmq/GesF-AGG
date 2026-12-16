@@ -16,6 +16,12 @@ export async function loadCache(path: URL): Promise<SourceCache | null> {
     }
 }
 
+export function isCacheExpired(cache: SourceCache | null, intervalHours: number): boolean {
+    if (!cache) return true
+    const updated = Date.parse(cache.updated)
+    return Number.isNaN(updated) || Date.now() - updated >= intervalHours * 3600_000
+}
+
 export async function writeJson(path: URL, data: unknown): Promise<void> {
     await writeFile(path, `${JSON.stringify(data, null, 4)}\n`)
 }

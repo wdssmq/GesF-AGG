@@ -1,7 +1,7 @@
 import { mkdir } from 'node:fs/promises'
 import { fetchCnb, parseCnb } from './fetch-cnb.ts'
 import { fetchGithub, parseGithub } from './fetch-github.ts'
-import { DATA_DIR, loadCache, loadConfig, writeJson } from './lib/lib.ts'
+import { DATA_DIR, isCacheExpired, loadCache, loadConfig, writeJson } from './lib/lib.ts'
 import { fetchRss, parseRss } from './fetch-rss.ts'
 import type { CacheEntry, SourceCache, SourceItem } from './types.ts'
 
@@ -24,6 +24,10 @@ async function main(): Promise<void> {
         for (const source of group.sources) {
             const path = new URL(`${source.id}.json`, CACHE_DIR)
             const previous = await loadCache(path)
+            if (previous && !isCacheExpired(previous, config.intervalHours)) {
+                console.log(`[i] ${source.id}: cache 未过期，跳过`)
+                continue
+            }
             let rows: CacheEntry[] | null = null
             try {
                 rows = await fetchEntries(source)
