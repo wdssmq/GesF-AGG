@@ -55,6 +55,7 @@ async function main(): Promise<void> {
             console.log(`[OK] ${source.id}: 拉取 ${rows.length} 条`)
         }
     }
+    console.log(`-----------`)
 }
 
 await main()
