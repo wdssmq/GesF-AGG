@@ -16,10 +16,10 @@ export async function loadCache(path: URL): Promise<SourceCache | null> {
     }
 }
 
-export function isCacheExpired(cache: SourceCache | null, intervalHours: number): boolean {
+export function isCacheExpired(cache: SourceCache | null, intervalMinutes: number): boolean {
     if (!cache) return true
     const updated = Date.parse(cache.updated)
-    return Number.isNaN(updated) || Date.now() - updated >= intervalHours * 3600_000
+    return Number.isNaN(updated) || Date.now() - updated >= intervalMinutes * 60_000
 }
 
 export async function writeJson(path: URL, data: unknown): Promise<void> {

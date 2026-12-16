@@ -30,7 +30,7 @@ async function main(): Promise<void> {
                 previous = await getRemoteCache(source.id)
                 if (previous) console.log(`[i] ${source.id}: 远程 cache 命中`)
             }
-            if (previous && !isCacheExpired(previous, config.intervalHours)) {
+            if (previous && !isCacheExpired(previous, conf.intervalMinutes)) {
                 console.log(`[i] ${source.id}: cache 未过期，跳过`)
                 continue
             }

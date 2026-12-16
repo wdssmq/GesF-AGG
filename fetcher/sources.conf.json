@@ -1,6 +1,5 @@
 {
     "limit": 100,
-    "intervalHours": 1,
     "groups": [
         {
             "id": "article",

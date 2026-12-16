@@ -16,7 +16,6 @@ export interface SourceGroup {
 
 export interface SourceConfig {
     limit: number
-    intervalHours: number
     groups: SourceGroup[]
 }
 
