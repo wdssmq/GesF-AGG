@@ -2,14 +2,21 @@
     "sourceId": "github-wdssmq",
     "title": "wdssmq (沉冰浮水)@github",
     "sourceUrl": "https://github.com/wdssmq",
-    "updated": "2026-12-17T00:46:59.647Z",
+    "updated": "2026-12-17T22:41:46.404Z",
     "entries": [
         {
-            "id": "30378608544",
+            "id": "30469226468",
             "title": "wdssmq/zbp-note",
             "link": "https://github.com/wdssmq/zbp-note",
             "summary": "一些有关 Z-BlogPHP 的笔记",
-            "published": "2026-12-16T16:58:56Z"
+            "published": "2026-12-17T12:47:41Z"
+        },
+        {
+            "id": "30461733283",
+            "title": "wdssmq/HelloZBlog",
+            "link": "https://github.com/wdssmq/HelloZBlog",
+            "summary": "Z-BlogPHP 插件开发演示",
+            "published": "2026-12-17T10:04:41Z"
         },
         {
             "id": "30373865940",

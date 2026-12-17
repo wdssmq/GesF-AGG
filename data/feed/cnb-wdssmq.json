@@ -2,8 +2,29 @@
     "sourceId": "cnb-wdssmq",
     "title": "wdssmq (沉冰浮水)@cnb",
     "sourceUrl": "https://cnb.cool/u/wdssmq",
-    "updated": "2026-12-17T00:47:01.593Z",
+    "updated": "2026-12-17T22:41:48.671Z",
     "entries": [
+        {
+            "id": "2133560824732430336",
+            "title": "ytecn/ytecn_yuandan",
+            "link": "https://cnb.cool/ytecn/ytecn_yuandan",
+            "summary": "",
+            "published": "2026-12-17T13:54:05Z"
+        },
+        {
+            "id": "2120934642195107840",
+            "title": "ytecn/zbp-site-deploy",
+            "link": "https://cnb.cool/ytecn/zbp-site-deploy",
+            "summary": "Z-BlogPHP 测试站一键部署",
+            "published": "2026-12-17T13:45:03Z"
+        },
+        {
+            "id": "2121275418380865536",
+            "title": "GesF-Lib/git-tutorial",
+            "link": "https://cnb.cool/GesF-Lib/git-tutorial",
+            "summary": "水水的 Git 教程；",
+            "published": "2026-12-17T08:57:53Z"
+        },
         {
             "id": "2125502300252274688",
             "title": "zblogcn/docs-zblogcn",
@@ -17,13 +38,6 @@
             "link": "https://cnb.cool/zblogcn/developer-application",
             "summary": "Z-BlogPHP 开发者申请……",
             "published": "2026-12-16T15:19:10Z"
-        },
-        {
-            "id": "2121275418380865536",
-            "title": "GesF-Lib/git-tutorial",
-            "link": "https://cnb.cool/GesF-Lib/git-tutorial",
-            "summary": "水水的 Git 教程；",
-            "published": "2026-12-14T08:08:45Z"
         },
         {
             "id": "2109928105192374272",
@@ -115,13 +129,6 @@
             "link": "https://cnb.cool/GesF-Lib/see-skill",
             "summary": "使用技能连接 S.EE 图床服务（原 SM.MS）",
             "published": "2026-11-17T14:10:26Z"
-        },
-        {
-            "id": "2120934642195107840",
-            "title": "ytecn/zbp-site-deploy",
-            "link": "https://cnb.cool/ytecn/zbp-site-deploy",
-            "summary": "Z-BlogPHP 测试站一键部署",
-            "published": "2026-11-13T17:22:42Z"
         },
         {
             "id": "2120920211569741824",
