@@ -2,35 +2,42 @@
     "sourceId": "github-wdssmq",
     "title": "wdssmq (沉冰浮水)@github",
     "sourceUrl": "https://github.com/wdssmq",
-    "updated": "2026-12-17T22:41:46.404Z",
+    "updated": "2026-12-18T22:40:20.521Z",
     "entries": [
         {
-            "id": "30469226468",
+            "id": "30565742337",
             "title": "wdssmq/zbp-note",
             "link": "https://github.com/wdssmq/zbp-note",
             "summary": "一些有关 Z-BlogPHP 的笔记",
-            "published": "2026-12-17T12:47:41Z"
+            "published": "2026-12-17T12:11:48Z"
         },
         {
-            "id": "30461733283",
+            "id": "30524030434",
             "title": "wdssmq/HelloZBlog",
             "link": "https://github.com/wdssmq/HelloZBlog",
             "summary": "Z-BlogPHP 插件开发演示",
-            "published": "2026-12-17T10:04:41Z"
+            "published": "2026-12-17T13:29:23Z"
         },
         {
-            "id": "30373865940",
-            "title": "wdssmq/GesF-AGG",
-            "link": "https://github.com/wdssmq/GesF-AGG",
-            "summary": "用来记录和聚合各种折腾的东西，代码，文章或视频什么的…",
-            "published": "2026-12-16T11:25:40Z"
-        },
-        {
-            "id": "30337329907",
+            "id": "30518833768",
             "title": "wdssmq/Markdown-To-Z-Blog",
             "link": "https://github.com/wdssmq/Markdown-To-Z-Blog",
             "summary": "使用 GitHub Actions + Markdown 更新 Z-Blog 博客。#md2zb",
-            "published": "2026-12-16T12:26:59Z"
+            "published": "2026-12-17T13:17:29Z"
+        },
+        {
+            "id": "30497864831",
+            "title": "wdssmq/GesF-AGG",
+            "link": "https://github.com/wdssmq/GesF-AGG",
+            "summary": "用来记录和聚合各种折腾的东西，代码，文章或视频什么的…",
+            "published": "2026-12-16T12:58:14Z"
+        },
+        {
+            "id": "30490205245",
+            "title": "wdssmq/GesF-DB",
+            "link": "https://github.com/wdssmq/GesF-DB",
+            "summary": "",
+            "published": "2026-12-16T12:05:23Z"
         },
         {
             "id": "30137413748",
