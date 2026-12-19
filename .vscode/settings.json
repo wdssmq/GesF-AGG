@@ -1,0 +1,18 @@
+{
+  // 来源：https://github.com/antfu/vscode-file-nesting-config（按本仓库文件类型裁剪）
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.expand": false,
+  "explorer.fileNesting.patterns": {
+    ".env": "*.env, .env.*, .envrc",
+    ".gitignore": ".gitattributes, .gitmodules, .gitmessage, .lfsconfig, .mailmap, .git-blame*",
+    "astro.config.*": "*.env, .env.*, .envrc, vite.config.*, tailwind.config.*, postcss.config.*",
+    "package.json": ".editorconfig, .eslint*, .github*, .gitignore, .npm*, .nvmrc, .pnpm*, .vscode*, eslint*, pnpm*, tsconfig.*",
+    "tsconfig.json": "tsconfig*.tsbuildinfo, tsconfig.*.json",
+    "README*": "LICENSE, README-*, CHANGELOG*, CONTRIBUTING*",
+    "*.css": "$(capture).css.map, $(capture).*.css",
+    "*.js": "$(capture).js.map, $(capture).*.js, $(capture)_*.js, $(capture).d.ts, $(capture).d.ts.map",
+    "*.mjs": "$(capture).mjs.map, $(capture).*.mjs, $(capture)_*.mjs",
+    "*.ts": "$(capture).js, $(capture).d.ts.map, $(capture).*.ts, $(capture)_*.js, $(capture)_*.ts",
+    "*.md": "$(capture).*"
+  }
+}
