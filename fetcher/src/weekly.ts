@@ -3,7 +3,7 @@ import { DATA_DIR, loadCache, loadConfig, writeJson } from './lib/lib.ts'
 
 const FEED_DIR = new URL('feed/', DATA_DIR)
 const WEEKLY_PATH = new URL('weekly.json', DATA_DIR)
-const SITE_URL = process.env.GESF_SITE_URL ?? 'https://github.com/wdssmq/GesF-AGG'
+const SITE_URL = 'https://agg.wdssmq.com'
 const LIMIT = 15
 
 interface Row extends CacheEntry {
