@@ -85,7 +85,7 @@ async function main(): Promise<void> {
     const digest: WeeklyDigest = {
         week,
         id: `${now.getUTCFullYear()}:weekly-${week}`,
-        title: `咸鱼速报 · ${week}`,
+        title: `咸鱼纪要 · ${week}`,
         link: `${SITE_URL}/`,
         published: weekStart(now),
         updated: now.toISOString(),

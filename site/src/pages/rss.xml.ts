@@ -5,7 +5,7 @@ import { loadWeekly, renderWeeklyContent } from '@site/src/data/load.ts'
 export const GET: APIRoute = async () => {
     const digest = await loadWeekly()
     const feed: Feed = {
-        title: '咸鱼速报',
+        title: '咸鱼纪要',
         link: digest?.link ?? 'https://github.com/wdssmq/GesF-AGG/',
         description: '咸鱼纪要丨diu 协会活动记录',
         language: 'zh-CN',
