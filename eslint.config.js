@@ -2,6 +2,8 @@ import antfu from '@antfu/eslint-config'
 
 export default antfu(
     {
+        // 忽略抓取生成的数据
+        ignores: ['data/**'],
         astro: true,
         stylistic: {
             // 缩进

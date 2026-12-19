@@ -6,6 +6,18 @@ settings:
 
 importers:
 
+  .:
+    devDependencies:
+      '@antfu/eslint-config':
+        specifier: ^10.0.0
+        version: 10.0.0(@typescript-eslint/typescript-estree@8.75.0(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(@vue/compiler-sfc@3.5.47)(astro-eslint-parser@3.2.0)(eslint-plugin-astro@3.2.3(@typescript-eslint/parser@8.75.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0)))(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3)
+      eslint:
+        specifier: ^10.17.0
+        version: 10.17.0(jiti@2.7.0)
+      eslint-plugin-astro:
+        specifier: ^3.2.3
+        version: 3.2.3(@typescript-eslint/parser@8.75.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0))
+
   fetcher:
     dependencies:
       fast-xml-parser:
@@ -30,16 +42,6 @@ importers:
       tailwindcss:
         specifier: ^4.3.5
         version: 4.3.5
-    devDependencies:
-      '@antfu/eslint-config':
-        specifier: ^10.0.0
-        version: 10.0.0(@typescript-eslint/typescript-estree@8.75.0(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(@vue/compiler-sfc@3.5.47)(astro-eslint-parser@3.2.0)(eslint-plugin-astro@3.2.3(@typescript-eslint/parser@8.75.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0)))(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3)
-      eslint:
-        specifier: ^10.17.0
-        version: 10.17.0(jiti@2.7.0)
-      eslint-plugin-astro:
-        specifier: ^3.2.3
-        version: 3.2.3(@typescript-eslint/parser@8.75.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0))
 
 packages:
 

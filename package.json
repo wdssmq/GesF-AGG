@@ -1,0 +1,14 @@
+{
+  "name": "gesf-agg",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "^10.0.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-astro": "^3.2.3"
+  }
+}
