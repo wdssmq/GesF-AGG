@@ -1,0 +1,136 @@
+{
+    "week": "2026-W51",
+    "id": "2026:weekly-2026-W51",
+    "title": "咸鱼速报 · 2026-W51",
+    "link": "https://github.com/wdssmq/GesF-AGG/",
+    "published": "2026-12-14T00:00:00.000Z",
+    "updated": "2026-12-19T16:10:49.307Z",
+    "groups": [
+        {
+            "sourceId": "cnb-wdssmq",
+            "title": "wdssmq (沉冰浮水)@cnb",
+            "sourceUrl": "https://cnb.cool/u/wdssmq",
+            "entries": [
+                {
+                    "id": "2133560824732430336",
+                    "title": "ytecn/ytecn_yuandan",
+                    "link": "https://cnb.cool/ytecn/ytecn_yuandan",
+                    "summary": "",
+                    "published": "2026-12-18T13:59:46Z"
+                },
+                {
+                    "id": "2121275418380865536",
+                    "title": "GesF-Lib/git-tutorial",
+                    "link": "https://cnb.cool/GesF-Lib/git-tutorial",
+                    "summary": "水水的 Git 教程；",
+                    "published": "2026-12-18T06:28:08Z"
+                },
+                {
+                    "id": "2120934642195107840",
+                    "title": "ytecn/zbp-site-deploy",
+                    "link": "https://cnb.cool/ytecn/zbp-site-deploy",
+                    "summary": "Z-BlogPHP 测试站一键部署",
+                    "published": "2026-12-17T13:45:03Z"
+                },
+                {
+                    "id": "2125502300252274688",
+                    "title": "zblogcn/docs-zblogcn",
+                    "link": "https://cnb.cool/zblogcn/docs-zblogcn",
+                    "summary": "Z-Blog 文档镜像",
+                    "published": "2026-12-16T17:01:09Z"
+                },
+                {
+                    "id": "2114211961453326336",
+                    "title": "zblogcn/developer-application",
+                    "link": "https://cnb.cool/zblogcn/developer-application",
+                    "summary": "Z-BlogPHP 开发者申请……",
+                    "published": "2026-12-16T15:19:10Z"
+                }
+            ]
+        },
+        {
+            "sourceId": "github-wdssmq",
+            "title": "wdssmq (沉冰浮水)@github",
+            "sourceUrl": "https://github.com/wdssmq",
+            "entries": [
+                {
+                    "id": "30524030434",
+                    "title": "wdssmq/HelloZBlog",
+                    "link": "https://github.com/wdssmq/HelloZBlog",
+                    "summary": "Z-BlogPHP 插件开发演示",
+                    "published": "2026-12-17T13:29:23Z"
+                },
+                {
+                    "id": "30518833768",
+                    "title": "wdssmq/Markdown-To-Z-Blog",
+                    "link": "https://github.com/wdssmq/Markdown-To-Z-Blog",
+                    "summary": "使用 GitHub Actions + Markdown 更新 Z-Blog 博客。#md2zb",
+                    "published": "2026-12-17T13:17:29Z"
+                },
+                {
+                    "id": "30565742337",
+                    "title": "wdssmq/zbp-note",
+                    "link": "https://github.com/wdssmq/zbp-note",
+                    "summary": "一些有关 Z-BlogPHP 的笔记",
+                    "published": "2026-12-17T12:11:48Z"
+                },
+                {
+                    "id": "30497864831",
+                    "title": "wdssmq/GesF-AGG",
+                    "link": "https://github.com/wdssmq/GesF-AGG",
+                    "summary": "用来记录和聚合各种折腾的东西，代码，文章或视频什么的…",
+                    "published": "2026-12-16T12:58:14Z"
+                },
+                {
+                    "id": "30490205245",
+                    "title": "wdssmq/GesF-DB",
+                    "link": "https://github.com/wdssmq/GesF-DB",
+                    "summary": "",
+                    "published": "2026-12-16T12:05:23Z"
+                }
+            ]
+        },
+        {
+            "sourceId": "bilibili-wdssmq",
+            "title": "沉冰浮水@bilibili",
+            "sourceUrl": "https://space.bilibili.com/44744006",
+            "entries": [
+                {
+                    "id": "0",
+                    "title": "[沉冰浮水]「GM_脚本」「小代码」Feedly 标记已读辅助",
+                    "link": "https://www.bilibili.com/video/BV1Tt4y1F79z",
+                    "summary": "<p><a href=\"https://www.bilibili.com/video/BV1Tt4y1F79z\" rel=\"noreferrer\">「GM_脚本」「小代码」Feedly 标记已读辅助</a></p><p>uid: 44744006 / bvid: BV1Tt4y1F79z</p><p>发布：2022-10-18 00:00:00</p><p>提交：2026-12-14 22:09:15</p>",
+                    "published": "Mon, 14 Dec 2026 22:09:15 +0800"
+                },
+                {
+                    "id": "1",
+                    "title": "[沉冰浮水]「小代码」Z-BlogPHP 插件开发之热重载演示（LiveReload）",
+                    "link": "https://www.bilibili.com/video/BV1eD4y147f3",
+                    "summary": "<p><a href=\"https://www.bilibili.com/video/BV1eD4y147f3\" rel=\"noreferrer\">「小代码」Z-BlogPHP 插件开发之热重载演示（LiveReload）</a></p><p>uid: 44744006 / bvid: BV1eD4y147f3</p><p>发布：2022-11-02 00:00:00</p><p>提交：2026-12-14 22:09:15</p>",
+                    "published": "Mon, 14 Dec 2026 22:09:15 +0800"
+                },
+                {
+                    "id": "2",
+                    "title": "[沉冰浮水]「小代码」Z-BlogPHP 插件开发功能点演示「合集向」",
+                    "link": "https://www.bilibili.com/video/BV1we4y1x7GQ",
+                    "summary": "<p><a href=\"https://www.bilibili.com/video/BV1we4y1x7GQ\" rel=\"noreferrer\">「小代码」Z-BlogPHP 插件开发功能点演示「合集向」</a></p><p>uid: 44744006 / bvid: BV1we4y1x7GQ</p><p>发布：2022-11-04 00:00:00</p><p>提交：2026-12-14 22:09:15</p>",
+                    "published": "Mon, 14 Dec 2026 22:09:15 +0800"
+                },
+                {
+                    "id": "3",
+                    "title": "[沉冰浮水]「水坑」关于一个能用但是错误的正则表达式",
+                    "link": "https://www.bilibili.com/video/BV1Z14y1V7MR",
+                    "summary": "<p><a href=\"https://www.bilibili.com/video/BV1Z14y1V7MR\" rel=\"noreferrer\">「水坑」关于一个能用但是错误的正则表达式</a></p><p>uid: 44744006 / bvid: BV1Z14y1V7MR</p><p>发布：2022-11-07 00:00:00</p><p>提交：2026-12-14 22:09:15</p>",
+                    "published": "Mon, 14 Dec 2026 22:09:15 +0800"
+                },
+                {
+                    "id": "4",
+                    "title": "[沉冰浮水]沉冰浮水的2022通关之路竟然获得了这些成就......",
+                    "link": "https://www.bilibili.com/video/BV19e4y157hs",
+                    "summary": "<p><a href=\"https://www.bilibili.com/video/BV19e4y157hs\" rel=\"noreferrer\">沉冰浮水的2022通关之路竟然获得了这些成就......</a></p><p>uid: 44744006 / bvid: BV19e4y157hs</p><p>发布：2022-12-31 00:00:00</p><p>提交：2026-12-14 22:09:15</p>",
+                    "published": "Mon, 14 Dec 2026 22:09:15 +0800"
+                }
+            ]
+        }
+    ]
+}
