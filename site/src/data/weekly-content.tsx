@@ -38,15 +38,15 @@ type Props = Record<string, string | number>
 export function renderWeeklyContent(digest: WeeklyDigest): string {
     return (
         <Fragment>
-            <h1>{escapeXml(digest.title)}</h1>
+            {/* <h1>{escapeXml(digest.title)}</h1> */}
             {digest.groups.map(group => (
                 <Fragment>
-                    <h2>{escapeXml(group.title)} <a href={`/source/${group.sourceId}/`}>[查看更多]</a></h2>
+                    <h2>{escapeXml(group.title)} 丨 <a href={`/source/${group.sourceId}/`}>[查看更多]</a></h2>
                     {group.entries.map(entry => (
                         <Fragment>
                             <p><a href={entry.link}>{escapeXml(entry.title)}</a></p>
                             <div>{entry.summary}</div>
-                            <small>{escapeXml(entry.published)}</small>
+                            {/* <small>{escapeXml(entry.published)}</small> */}
                         </Fragment>
                     ))}
                 </Fragment>
