@@ -61,16 +61,21 @@ const { groups, active } = Astro.props;
             </div>
         ))}
 
-        <a
-            href="https://github.com/wdssmq/GesF-AGG"
-            target="_blank"
-            class="mt-auto flex items-center gap-2 rounded px-3 py-2 text-sm text-base-content/60 hover:bg-base-200 hover:text-base-content"
-            aria-label="GitHub"
-            title="wdssmq/GesF-AGG"
-        >
-            <GithubIcon size={16} />
-            <span>GitHub</span>
-        </a>
+        <div class="mt-auto">
+            <div class="flex items-center gap-2 px-3 py-2 rounded text-sm text-base-content/60">
+                <a href="/rss.xml" title="RSS 订阅" class="inline-flex h-8 items-center rounded px-2 text-base-content/60 hover:bg-base-200 hover:text-base-content">RSS</a>
+                <a href="/atom.xml" title="Atom 订阅" class="inline-flex h-8 items-center rounded px-2 text-base-content/60 hover:bg-base-200 hover:text-base-content">Atom</a>
+                <a
+                    href="https://github.com/wdssmq/GesF-AGG"
+                    target="_blank"
+                    class="ml-auto inline-flex h-8 items-center rounded px-2 text-base-content/60 hover:bg-base-200 hover:text-base-content"
+                    aria-label="GitHub"
+                    title="wdssmq/GesF-AGG"
+                >
+                    <GithubIcon size={16} />
+                </a>
+            </div>
+        </div>
     </aside>
 </div>
 
