@@ -92,4 +92,14 @@ export default antfu(
             'jsonc/indent': 'off',
         },
     },
+    {
+        // YAML 文件规则：沿用 2 空格缩进，避免生成脚本被 stylistic.indent 改写
+        files: ['**/*.yml', '**/*.yaml'],
+        rules: {
+            'yaml/indent': ['error', 2],
+            'yaml/quotes': 'off',
+            // 换行符由 Git core.autocrlf 管理，Windows 下不强制 LF
+            'style/linebreak-style': 'off',
+        },
+    },
 )
