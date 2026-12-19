@@ -2,7 +2,7 @@
     "week": "2026-W51",
     "id": "2026:weekly-2026-W51",
     "title": "咸鱼纪要 · 2026-W51",
-    "link": "https://github.com/wdssmq/GesF-AGG/",
+    "link": "https://agg.wdssmq.com/",
     "published": "2026-12-14T00:00:00.000Z",
     "updated": "2026-12-19T16:10:49.307Z",
     "groups": [
@@ -85,7 +85,7 @@
                     "id": "30490205245",
                     "title": "wdssmq/GesF-DB",
                     "link": "https://github.com/wdssmq/GesF-DB",
-                    "summary": "",
+                    "summary": "wdssmq/GesF-AGG 配套的数据存储层（Cloudflare Worker）",
                     "published": "2026-12-16T12:05:23Z"
                 }
             ]
