@@ -30,6 +30,9 @@ importers:
 
   site:
     dependencies:
+      '@bliztek/feed-generator':
+        specifier: ^2.2.0
+        version: 2.2.0
       '@tailwindcss/vite':
         specifier: ^4.3.5
         version: 4.3.5(vite@7.3.8(@types/node@26.6.12)(jiti@2.7.0)(lightningcss@1.33.0)(yaml@2.9.1))
@@ -222,6 +225,9 @@ packages:
   '@babel/types@7.29.18':
     resolution: {integrity: sha512-mE7CnaDw8d6YZeACu9N6OVAI/XJ0G4QmWGBfQ0jC+1UOvZheAwPeygLhDZ1sCce9lR4q/NuCfa4r6Jqs86Mgcg==}
     engines: {node: '>=6.9.0'}
+
+  '@bliztek/feed-generator@2.2.0':
+    resolution: {integrity: sha512-q96+qRp1v5eVoak1WZ1I4ihQP8uoVciS8/wkkqnBxyrD5ID+O+Zbjh9H0tx/tacmHt0YpFU0+YUvgomlkr2gyg==}
 
   '@cacheable/memory@2.2.0':
     resolution: {integrity: sha512-CTLKqLItRCEixEAewD3/j9DB3/o96gpTPD4eJ1v+DGOlxZRZncRQkGYqqnAGCscYd6RNeXfGeiuCphsPtqyIfQ==}
@@ -3016,6 +3022,8 @@ snapshots:
     dependencies:
       '@babel/helper-string-parser': 7.29.17
       '@babel/helper-validator-identifier': 7.29.17
+
+  '@bliztek/feed-generator@2.2.0': {}
 
   '@cacheable/memory@2.2.0':
     dependencies:
