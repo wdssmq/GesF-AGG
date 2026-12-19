@@ -46,8 +46,8 @@ jobs:
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          if [ -n "$(git status --porcelain data/feed)" ]; then
-            git add data/feed
+          if [ -n "$(git status --porcelain data/feed data/weekly.json)" ]; then
+            git add data/feed data/weekly.json
             git commit -m "chore(data): 定时更新数据源内容"
             git push origin "HEAD:${{ github.ref_name }}"
           fi
