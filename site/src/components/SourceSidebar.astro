@@ -94,9 +94,8 @@ const { groups, active } = Astro.props as Props;
         try { localStorage.setItem(PIN_KEY, String(pinned)); } catch { /* 存储不可用时忽略 */ }
     }
 
-    // hovering 只表示临时悬停；wasAway 记录鼠标是否离开过，用来解除强制隐藏。
+    // hovering 表示鼠标是否临时悬停在侧栏上。
     let hovering = false;
-    let wasAway = true;
 
     // 侧栏可见包含临时悬停、键盘聚焦和用户固定三种情形。
     function isVisible() {
@@ -133,19 +132,16 @@ const { groups, active } = Astro.props as Props;
         setPin(sidebar.dataset.pinned !== "true");
     });
 
-    // 鼠标进入时开始临时悬停，离开时结束临时悬停。
+    // 鼠标进入时解除强制隐藏并开始临时悬停。
     sidebar.addEventListener("mouseenter", () => {
         hovering = true;
-        if (wasAway) {
-            sidebar.dataset.hidden = "false";
-        }
+        sidebar.dataset.hidden = "false";
         syncPinButton();
     });
 
-    // 离开侧栏只结束临时悬停；强制隐藏要等下一次进入才解除。
+    // 离开侧栏只结束临时悬停。
     sidebar.addEventListener("mouseleave", () => {
         hovering = false;
-        wasAway = true;
         syncPinButton();
     });
 
