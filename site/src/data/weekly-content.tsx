@@ -45,7 +45,7 @@ export function renderWeeklyContent(digest: WeeklyDigest): string {
                     {group.entries.map(entry => (
                         <Fragment>
                             <p><a href={entry.link}>{escapeXml(entry.title)}</a></p>
-                            <div>{entry.summary}</div>
+                            <div>{escapeXml(entry.summary)}</div>
                             {/* <small>{escapeXml(entry.published)}</small> */}
                         </Fragment>
                     ))}
