@@ -56,7 +56,7 @@ const entries = groups
                     <div class="min-w-0">
                         <a href={entry.link} title={entry.title} class="block text-lg font-semibold hover:underline" target="_blank">{entry.title}</a>
                         <div class="mt-1 text-xs opacity-60">
-                            <a href={entry.source.url} title={entry.source.title} target="_blank" class="hover:underline">{entry.source.title}</a> / {formatDate(entry.published, TIME)}
+                            <a href={entry.source.url} title={entry.source.title} target="_blank" class="hidden hover:underline after:content-['_/_'] sm:inline">{entry.source.title}</a>{formatDate(entry.published, TIME)}
                         </div>
                         <p class="mt-1 line-clamp-2 text-sm opacity-80">{cleanSummary(entry.summary) || '暂无摘要'}</p>
                     </div>
