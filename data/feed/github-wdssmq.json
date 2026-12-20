@@ -2,70 +2,217 @@
     "sourceId": "github-wdssmq",
     "title": "wdssmq (沉冰浮水)@github",
     "sourceUrl": "https://github.com/wdssmq",
-    "updated": "2026-12-19T21:56:17.305Z",
+    "updated": "2026-12-20T09:49:33.546Z",
     "entries": [
         {
-            "id": "30615306887",
-            "title": "wdssmq/zbp-note",
-            "link": "https://github.com/wdssmq/zbp-note",
-            "summary": "一些有关 Z-BlogPHP 的笔记",
-            "published": "2026-12-18T07:01:05Z"
-        },
-        {
-            "id": "30588826306",
-            "title": "wdssmq/HelloZBlog",
-            "link": "https://github.com/wdssmq/HelloZBlog",
-            "summary": "Z-BlogPHP 插件开发演示",
-            "published": "2026-12-17T14:53:50Z"
-        },
-        {
-            "id": "30518833768",
-            "title": "wdssmq/Markdown-To-Z-Blog",
-            "link": "https://github.com/wdssmq/Markdown-To-Z-Blog",
-            "summary": "使用 GitHub Actions + Markdown 更新 Z-Blog 博客。#md2zb",
-            "published": "2026-12-17T13:17:29Z"
-        },
-        {
-            "id": "30497864831",
+            "id": "1496163397",
             "title": "wdssmq/GesF-AGG",
             "link": "https://github.com/wdssmq/GesF-AGG",
             "summary": "用来记录和聚合各种折腾的东西，代码，文章或视频什么的…",
-            "published": "2026-12-16T12:58:14Z"
+            "published": "2026-12-20T09:47:31Z"
         },
         {
-            "id": "30490205245",
+            "id": "217961292",
+            "title": "wdssmq/userscript",
+            "link": "https://github.com/wdssmq/userscript",
+            "summary": "各种「GM_脚本」",
+            "published": "2026-12-20T09:43:48Z"
+        },
+        {
+            "id": "1408301503",
+            "title": "wdssmq/zbp_odd_Later",
+            "link": "https://github.com/wdssmq/zbp_odd_Later",
+            "summary": "一个收集 B 站视频链接的「奇怪插件」 For Z-BlogPHP",
+            "published": "2026-12-20T09:09:58Z"
+        },
+        {
+            "id": "497908414",
+            "title": "wdssmq/blog-hexo",
+            "link": "https://github.com/wdssmq/blog-hexo",
+            "summary": "个人博客文章的 Hexo 构建",
+            "published": "2026-12-19T14:32:12Z"
+        },
+        {
+            "id": "611239967",
+            "title": "wdssmq/maupassant-hexo",
+            "link": "https://github.com/wdssmq/maupassant-hexo",
+            "summary": "A simple Hexo theme forked from icylogic.",
+            "published": "2026-12-19T14:31:41Z"
+        },
+        {
+            "id": "820766146",
+            "title": "wdssmq/php-nginx-dc",
+            "link": "https://github.com/wdssmq/php-nginx-dc",
+            "summary": "用于部署多站点 PHP + Nginx 环境的 Docker Compose 配置，使用 webdevops/php-nginx；",
+            "published": "2026-12-19T12:28:24Z"
+        },
+        {
+            "id": "1361098095",
+            "title": "wdssmq/zbp-note",
+            "link": "https://github.com/wdssmq/zbp-note",
+            "summary": "一些有关 Z-BlogPHP 的笔记",
+            "published": "2026-12-18T07:04:50Z"
+        },
+        {
+            "id": "270929970",
+            "title": "wdssmq/HelloZBlog",
+            "link": "https://github.com/wdssmq/HelloZBlog",
+            "summary": "Z-BlogPHP 插件开发演示",
+            "published": "2026-12-17T14:53:49Z"
+        },
+        {
+            "id": "334015728",
+            "title": "wdssmq/Markdown-To-Z-Blog",
+            "link": "https://github.com/wdssmq/Markdown-To-Z-Blog",
+            "summary": "使用 GitHub Actions + Markdown 更新 Z-Blog 博客。#md2zb",
+            "published": "2026-12-17T13:31:24Z"
+        },
+        {
+            "id": "675183117",
+            "title": "wdssmq/GesF-Note",
+            "link": "https://github.com/wdssmq/GesF-Note",
+            "summary": "用来记录各种折腾的东西，代码，文章或视频什么的丨大概可以理解为「咸鱼速报」…",
+            "published": "2026-12-16T15:48:33Z"
+        },
+        {
+            "id": "1499163084",
             "title": "wdssmq/GesF-DB",
             "link": "https://github.com/wdssmq/GesF-DB",
             "summary": "wdssmq/GesF-AGG 配套的数据存储层（Cloudflare Worker）",
-            "published": "2026-12-16T12:05:23Z"
+            "published": "2026-12-16T12:47:43Z"
         },
         {
-            "id": "30137413748",
+            "id": "818902798",
             "title": "wdssmq/daisyui-astro-rpzohb",
             "link": "https://github.com/wdssmq/daisyui-astro-rpzohb",
             "summary": "Created with StackBlitz ⚡️",
-            "published": "2026-12-13T14:13:54Z"
+            "published": "2026-12-13T16:39:02Z"
         },
         {
-            "id": "30137024261",
+            "id": "1357955379",
             "title": "wdssmq/ai-tools",
             "link": "https://github.com/wdssmq/ai-tools",
             "summary": "AI 工具指令 / SKILLS",
-            "published": "2026-12-13T14:09:27Z"
+            "published": "2026-12-13T14:09:26Z"
         },
         {
-            "id": "29833120354",
+            "id": "1124019669",
             "title": "wdssmq/demo-astro-admin",
             "link": "https://github.com/wdssmq/demo-astro-admin",
             "summary": "基于 astro 的 Z-BlogPHP 后台设计架手架",
             "published": "2026-12-11T11:07:49Z"
         },
         {
-            "id": "29829882158",
-            "title": "wdssmq/userscript",
-            "link": "https://github.com/wdssmq/userscript",
-            "summary": "各种「GM_脚本」",
-            "published": "2026-12-10T13:45:48Z"
+            "id": "1409579237",
+            "title": "wdssmq/zbp-app-lint",
+            "link": "https://github.com/wdssmq/zbp-app-lint",
+            "summary": "对 Z-BlogPHP 插件 / 主题仓库统一执行 ESLint（JS）与 PHP-CS-Fixer（PHP）工作流",
+            "published": "2026-12-05T15:34:33Z"
+        },
+        {
+            "id": "1483185794",
+            "title": "wdssmq/zbp_Gravatar",
+            "link": "https://github.com/wdssmq/zbp_Gravatar",
+            "summary": "Gravatar For Z-BlogPHP",
+            "published": "2026-12-04T08:41:39Z"
+        },
+        {
+            "id": "316414028",
+            "title": "wdssmq/bookmarks",
+            "link": "https://github.com/wdssmq/bookmarks",
+            "summary": "水水的书签收藏",
+            "published": "2026-12-03T14:21:51Z"
+        },
+        {
+            "id": "332633443",
+            "title": "wdssmq/wdssmq",
+            "link": "https://github.com/wdssmq/wdssmq",
+            "summary": "关于`沉冰浮水`",
+            "published": "2026-12-03T06:57:28Z"
+        },
+        {
+            "id": "1080441503",
+            "title": "wdssmq/pocketbase-demo",
+            "link": "https://github.com/wdssmq/pocketbase-demo",
+            "summary": "pocketbase 的 docker 部署示例 + 使用 JS SDK 进行连接操作；",
+            "published": "2026-11-19T16:07:40Z"
+        },
+        {
+            "id": "481968222",
+            "title": "wdssmq/zbp-docker-compose",
+            "link": "https://github.com/wdssmq/zbp-docker-compose",
+            "summary": "使用 Docker Compose 快捷部署 Z-BlogPHP + MySQL",
+            "published": "2026-11-07T16:07:42Z"
+        },
+        {
+            "id": "1442894511",
+            "title": "wdssmq/Card-Cast",
+            "link": "https://github.com/wdssmq/Card-Cast",
+            "summary": "轮播名片生成器",
+            "published": "2026-11-02T11:45:37Z"
+        },
+        {
+            "id": "1408310171",
+            "title": "wdssmq/zbp_mz_ShortSth",
+            "link": "https://github.com/wdssmq/zbp_mz_ShortSth",
+            "summary": "",
+            "published": "2026-11-01T07:09:40Z"
+        },
+        {
+            "id": "1408298720",
+            "title": "wdssmq/zbp_FileIgnore",
+            "link": "https://github.com/wdssmq/zbp_FileIgnore",
+            "summary": "「废弃」Z-BlogPHP 开发辅助插件",
+            "published": "2026-10-31T17:29:30Z"
+        },
+        {
+            "id": "1441039891",
+            "title": "wdssmq/zbp_mz_DevKit",
+            "link": "https://github.com/wdssmq/zbp_mz_DevKit",
+            "summary": "依赖自动启用、开发模式自动开启、编辑器与插件分组切换、最近管理插件历史 - Z-BlogPHP 插件",
+            "published": "2026-10-31T17:06:30Z"
+        },
+        {
+            "id": "1408309673",
+            "title": "wdssmq/zbp_mz_ReviewLog",
+            "link": "https://github.com/wdssmq/zbp_mz_ReviewLog",
+            "summary": "旧文回顾 - Z-BlogPHP 插件",
+            "published": "2026-10-31T13:15:13Z"
+        },
+        {
+            "id": "1380886353",
+            "title": "wdssmq/zbp-tools",
+            "link": "https://github.com/wdssmq/zbp-tools",
+            "summary": "用于 Z-BlogPHP 开发调试的辅助脚本",
+            "published": "2026-10-31T13:12:08Z"
+        },
+        {
+            "id": "1408311911",
+            "title": "wdssmq/zbp_odd_FeedLogin",
+            "link": "https://github.com/wdssmq/zbp_odd_FeedLogin",
+            "summary": "",
+            "published": "2026-10-31T12:13:50Z"
+        },
+        {
+            "id": "220017467",
+            "title": "wdssmq/gridea-theme-simple",
+            "link": "https://github.com/wdssmq/gridea-theme-simple",
+            "summary": "一个漂亮的 Gridea 主题 Simple",
+            "published": "2026-10-31T07:34:17Z"
+        },
+        {
+            "id": "1369396977",
+            "title": "wdssmq/zblogphp-docker-image",
+            "link": "https://github.com/wdssmq/zblogphp-docker-image",
+            "summary": "",
+            "published": "2026-10-29T06:09:17Z"
+        },
+        {
+            "id": "94670311",
+            "title": "wdssmq/zblogphp",
+            "link": "https://github.com/wdssmq/zblogphp",
+            "summary": "Z-BlogPHP博客程序",
+            "published": "2026-10-28T10:30:15Z"
         },
         {
             "id": "29690971512",
@@ -75,32 +222,11 @@
             "published": "2026-12-09T18:35:17Z"
         },
         {
-            "id": "29362468907",
-            "title": "wdssmq/blog-hexo",
-            "link": "https://github.com/wdssmq/blog-hexo",
-            "summary": "个人博客文章的 Hexo 构建",
-            "published": "2026-12-05T19:00:06Z"
-        },
-        {
-            "id": "29320503492",
-            "title": "wdssmq/zbp_Gravatar",
-            "link": "https://github.com/wdssmq/zbp_Gravatar",
-            "summary": "Gravatar For Z-BlogPHP",
-            "published": "2026-12-04T08:13:05Z"
-        },
-        {
             "id": "29319710962",
             "title": "zblogcn/zblogphp",
             "link": "https://github.com/zblogcn/zblogphp",
             "summary": "Open-source website building program. ",
             "published": "2026-12-04T08:14:08Z"
-        },
-        {
-            "id": "29241944234",
-            "title": "wdssmq/zbp-app-lint",
-            "link": "https://github.com/wdssmq/zbp-app-lint",
-            "summary": "对 Z-BlogPHP 插件 / 主题仓库统一执行 ESLint（JS）与 PHP-CS-Fixer（PHP）工作流",
-            "published": "2026-12-05T15:11:38Z"
         }
     ]
 }
