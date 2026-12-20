@@ -127,9 +127,13 @@ const { groups, active } = Astro.props as Props;
         syncPinButton();
     }
 
-    // 点击只切换固定状态；取消固定由 setPin 强制隐藏。
+    // 桌面端点击切换固定状态；小屏点击只收起侧栏。
     pinButton.addEventListener("click", () => {
-        setPin(sidebar.dataset.pinned !== "true");
+        if (window.matchMedia("(min-width: 640px)").matches) {
+            setPin(sidebar.dataset.pinned !== "true");
+        } else {
+            setPin(false);
+        }
     });
 
     // 鼠标进入时解除强制隐藏并开始临时悬停。
