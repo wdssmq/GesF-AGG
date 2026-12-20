@@ -3,6 +3,10 @@
     transition: transform 200ms ease;
 }
 
+.feeds-sidebar .feeds-panel[data-ready='false'] a {
+    pointer-events: none;
+}
+
 .feeds-sidebar:hover .feeds-panel,
 .feeds-sidebar:focus-within .feeds-panel,
 .feeds-sidebar[data-pinned='true'] .feeds-panel {

@@ -82,6 +82,7 @@ const { groups, active } = Astro.props as Props;
 <script>
     const sidebar = document.querySelector("[data-sidebar]") as HTMLElement;
     const hoverBar = sidebar.querySelector("[data-hover-bar]") as HTMLElement;
+    const panel = sidebar.querySelector(".feeds-panel") as HTMLElement;
     // const pinWrap = sidebar.querySelector("[data-pin-wrap]") as HTMLElement;
     const pinButton = sidebar.querySelector("[data-pin]") as HTMLButtonElement;
 
@@ -152,6 +153,19 @@ const { groups, active } = Astro.props as Props;
     // 键盘焦点与鼠标悬停共用同一套可见性判断。
     sidebar.addEventListener("focusin", syncPinButton);
     sidebar.addEventListener("focusout", syncPinButton);
+
+    // 面板过渡期间禁用内部链接，过渡结束后恢复。
+    panel.addEventListener("transitionstart", (event) => {
+        if (event.target === panel && (event as TransitionEvent).propertyName === "transform") {
+            panel.dataset.ready = "false";
+        }
+    });
+    panel.addEventListener("transitionend", (event) => {
+        if (event.target === panel && (event as TransitionEvent).propertyName === "transform") {
+            panel.dataset.ready = "true";
+        }
+    });
+
     if (readPin()) {
         setPin(true);
     } else {
