@@ -7,7 +7,7 @@ interface Props {
     groups: GroupedFeed[]
     active?: string
 }
-const { groups, active } = Astro.props;
+const { groups, active } = Astro.props as Props;
 ---
 
 <div
