@@ -136,8 +136,8 @@ const { groups, active } = Astro.props as Props;
         }
     });
 
-    // 鼠标进入时解除强制隐藏并开始临时悬停。
-    sidebar.addEventListener("mouseenter", () => {
+    // 指针进入时解除强制隐藏并开始临时悬停。
+    sidebar.addEventListener("pointerenter", () => {
         hovering = true;
         sidebar.dataset.hidden = "false";
         syncPinButton();
