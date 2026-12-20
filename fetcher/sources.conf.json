@@ -29,6 +29,13 @@
                     "title": "wdssmq (沉冰浮水)@cnb",
                     "url": "https://cnb.cool/u/wdssmq",
                     "format": "cnb_repos"
+                },
+                {
+                    "id": "userscript-wdssmq",
+                    "title": "沉冰浮水@userscript",
+                    "url": "https://userscript.canihave.fun/feed.json",
+                    "homepage": "https://userscript.canihave.fun",
+                    "format": "json"
                 }
             ]
         },
