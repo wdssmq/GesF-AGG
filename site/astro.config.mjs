@@ -6,9 +6,16 @@ const srcDir = fileURLToPath(new URL('./src', import.meta.url))
 const dataDir = fileURLToPath(new URL('../data', import.meta.url))
 const fetcherDir = fileURLToPath(new URL('../fetcher', import.meta.url))
 
+const site = 'https://agg.wdssmq.com/'
+const description = '咸鱼纪要丨diu 协会活动记录'
+
 // https://astro.build/config
 export default defineConfig({
+    site,
     vite: {
+        define: {
+            'import.meta.env.SITE_DESC': JSON.stringify(description),
+        },
         plugins: [
             tailwindcss(),
         ],
