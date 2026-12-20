@@ -10,7 +10,7 @@ export const GET: APIRoute = async () => {
         description: '咸鱼纪要丨diu 协会活动记录',
         language: 'zh-CN',
         updated: digest?.updated,
-        feedLinks: { atom: '/rss.xml' },
+        feedLinks: { rss: '/rss.xml' },
         items: digest
             ? [{
                 id: digest.id,
