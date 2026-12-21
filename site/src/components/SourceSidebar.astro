@@ -95,22 +95,8 @@ const { groups, active } = Astro.props as Props;
         try { localStorage.setItem(PIN_KEY, String(pinned)); } catch { /* 存储不可用时忽略 */ }
     }
 
-    // hovering 表示鼠标是否临时悬停在侧栏上。
-    let hovering = false;
-
-    // 侧栏可见包含临时悬停、键盘聚焦和用户固定三种情形。
-    function isVisible() {
-        return (
-            sidebar.dataset.hidden !== "true" &&
-            (sidebar.dataset.pinned === "true" ||
-                hovering ||
-                sidebar.contains(document.activeElement))
-        );
-    }
-
     // pin 按钮沿用 Feedly 的可见/动画状态约定，并始终描述当前可执行动作。
     function syncPinButton() {
-        const visible = isVisible();
         // 控制按钮文字
         const buttonText =
             sidebar.dataset.pinned === "true" ? "Hide sidebar" : "Pin sidebar";
@@ -139,14 +125,12 @@ const { groups, active } = Astro.props as Props;
 
     // 指针进入时解除强制隐藏并开始临时悬停。
     sidebar.addEventListener("pointerenter", () => {
-        hovering = true;
         sidebar.dataset.hidden = "false";
         syncPinButton();
     });
 
     // 离开侧栏只结束临时悬停。
     sidebar.addEventListener("mouseleave", () => {
-        hovering = false;
         syncPinButton();
     });
 
