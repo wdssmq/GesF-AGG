@@ -12,11 +12,23 @@ function flatten<T>(value: T | T[] | undefined): T[] {
     return Array.isArray(value) ? value : [value]
 }
 
+function decodeEntities(value: string): string {
+    return value
+        .replace(/&lt;/g, '<')
+        .replace(/&gt;/g, '>')
+        .replace(/&quot;/g, '"')
+        .replace(/&#(?:0?39|x27);/gi, "'")
+        .replace(/&apos;/gi, "'")
+        .replace(/&nbsp;/gi, ' ')
+        .replace(/&amp;/g, '&')
+}
+
 function text(value: any): string {
     if (value === undefined || value === null) return ''
     const raw = typeof value === 'string' ? value : String(value['#text'] ?? value['@_href'] ?? '')
-    if (!/<a\b/i.test(raw)) return raw
-    const plain = raw.replace(/<a\b[^>]*>([\s\S]*?)<\/a>/gi, (_, inner) => inner.replace(/<[^>]*>/g, ''))
+    const decoded = decodeEntities(raw)
+    if (!/<a\b/i.test(decoded)) return decoded
+    const plain = decoded.replace(/<a\b[^>]*>([\s\S]*?)<\/a>/gi, (_, inner) => inner.replace(/<[^>]*>/g, ''))
     return plain.replace(/https?:\/\/[^\s<]+/g, '「🔗 网址需进入原文查看」')
 }
 
