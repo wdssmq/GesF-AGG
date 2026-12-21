@@ -1,11 +1,39 @@
 {
-    "week": "2026-W51",
-    "id": "2026:weekly-2026-W51",
-    "title": "咸鱼纪要 · 2026-W51",
+    "week": "2026-W52",
+    "id": "2026:weekly-2026-W52",
+    "title": "咸鱼纪要 · 2026-W52",
     "link": "https://agg.wdssmq.com/",
-    "published": "2026-12-14T00:00:00.000Z",
-    "updated": "2026-12-19T16:10:49.307Z",
+    "published": "2026-12-21T00:00:00.000Z",
+    "updated": "2026-12-21T13:12:57.993Z",
     "groups": [
+        {
+            "sourceId": "github-wdssmq",
+            "title": "wdssmq (沉冰浮水)@github",
+            "sourceUrl": "https://github.com/wdssmq",
+            "entries": [
+                {
+                    "id": "217961292",
+                    "title": "wdssmq/userscript",
+                    "link": "https://github.com/wdssmq/userscript",
+                    "summary": "各种「GM_脚本」",
+                    "published": "2026-12-21T13:11:53Z"
+                },
+                {
+                    "id": "1496163397",
+                    "title": "wdssmq/GesF-AGG",
+                    "link": "https://github.com/wdssmq/GesF-AGG",
+                    "summary": "用来记录和聚合各种折腾的东西，代码，文章或视频什么的…",
+                    "published": "2026-12-21T13:01:44Z"
+                },
+                {
+                    "id": "1408301503",
+                    "title": "wdssmq/zbp_odd_Later",
+                    "link": "https://github.com/wdssmq/zbp_odd_Later",
+                    "summary": "一个收集 B 站视频链接的「奇怪插件」 For Z-BlogPHP",
+                    "published": "2026-12-20T09:09:58Z"
+                }
+            ]
+        },
         {
             "sourceId": "cnb-wdssmq",
             "title": "wdssmq (沉冰浮水)@cnb",
@@ -15,78 +43,22 @@
                     "id": "2133560824732430336",
                     "title": "ytecn/ytecn_yuandan",
                     "link": "https://cnb.cool/ytecn/ytecn_yuandan",
-                    "summary": "",
-                    "published": "2026-12-18T13:59:46Z"
-                },
-                {
-                    "id": "2121275418380865536",
-                    "title": "GesF-Lib/git-tutorial",
-                    "link": "https://cnb.cool/GesF-Lib/git-tutorial",
-                    "summary": "水水的 Git 教程；",
-                    "published": "2026-12-18T06:28:08Z"
-                },
-                {
-                    "id": "2120934642195107840",
-                    "title": "ytecn/zbp-site-deploy",
-                    "link": "https://cnb.cool/ytecn/zbp-site-deploy",
-                    "summary": "Z-BlogPHP 测试站一键部署",
-                    "published": "2026-12-17T13:45:03Z"
-                },
-                {
-                    "id": "2125502300252274688",
-                    "title": "zblogcn/docs-zblogcn",
-                    "link": "https://cnb.cool/zblogcn/docs-zblogcn",
-                    "summary": "Z-Blog 文档镜像",
-                    "published": "2026-12-16T17:01:09Z"
-                },
-                {
-                    "id": "2114211961453326336",
-                    "title": "zblogcn/developer-application",
-                    "link": "https://cnb.cool/zblogcn/developer-application",
-                    "summary": "Z-BlogPHP 开发者申请……",
-                    "published": "2026-12-16T15:19:10Z"
+                    "summary": "Z-BlogPHP 测试站",
+                    "published": "2026-12-21T09:21:03Z"
                 }
             ]
         },
         {
-            "sourceId": "github-wdssmq",
-            "title": "wdssmq (沉冰浮水)@github",
-            "sourceUrl": "https://github.com/wdssmq",
+            "sourceId": "userscript-wdssmq",
+            "title": "沉冰浮水@userscript",
+            "sourceUrl": "https://userscript.canihave.fun",
             "entries": [
                 {
-                    "id": "30524030434",
-                    "title": "wdssmq/HelloZBlog",
-                    "link": "https://github.com/wdssmq/HelloZBlog",
-                    "summary": "Z-BlogPHP 插件开发演示",
-                    "published": "2026-12-17T13:29:23Z"
-                },
-                {
-                    "id": "30518833768",
-                    "title": "wdssmq/Markdown-To-Z-Blog",
-                    "link": "https://github.com/wdssmq/Markdown-To-Z-Blog",
-                    "summary": "使用 GitHub Actions + Markdown 更新 Z-Blog 博客。#md2zb",
-                    "published": "2026-12-17T13:17:29Z"
-                },
-                {
-                    "id": "30565742337",
-                    "title": "wdssmq/zbp-note",
-                    "link": "https://github.com/wdssmq/zbp-note",
-                    "summary": "一些有关 Z-BlogPHP 的笔记",
-                    "published": "2026-12-17T12:11:48Z"
-                },
-                {
-                    "id": "30497864831",
-                    "title": "wdssmq/GesF-AGG",
-                    "link": "https://github.com/wdssmq/GesF-AGG",
-                    "summary": "用来记录和聚合各种折腾的东西，代码，文章或视频什么的…",
-                    "published": "2026-12-16T12:58:14Z"
-                },
-                {
-                    "id": "30490205245",
-                    "title": "wdssmq/GesF-DB",
-                    "link": "https://github.com/wdssmq/GesF-DB",
-                    "summary": "wdssmq/GesF-AGG 配套的数据存储层（Cloudflare Worker）",
-                    "published": "2026-12-16T12:05:23Z"
+                    "id": "later-url",
+                    "title": "「水水」收集各种待看链接到远程服务器",
+                    "link": "https://github.com/wdssmq/userscript/tree/main/packages/later-url#readme",
+                    "summary": "收集 B 站视频等链接到远程服务器，以用于 RSS 订阅",
+                    "published": "2026-12-20T16:56:04.000Z"
                 }
             ]
         },
@@ -99,36 +71,71 @@
                     "id": "0",
                     "title": "[沉冰浮水]「GM_脚本」「小代码」Feedly 标记已读辅助",
                     "link": "https://www.bilibili.com/video/BV1Tt4y1F79z",
-                    "summary": "<p><a href=\"https://www.bilibili.com/video/BV1Tt4y1F79z\" rel=\"noreferrer\">「GM_脚本」「小代码」Feedly 标记已读辅助</a></p><p>uid: 44744006 / bvid: BV1Tt4y1F79z</p><p>发布：2022-10-18 00:00:00</p><p>提交：2026-12-14 22:09:15</p>",
-                    "published": "Mon, 14 Dec 2026 22:09:15 +0800"
+                    "summary": "&lt;p&gt;uid: 44744006 / bvid: BV1Tt4y1F79z&lt;/p&gt;&lt;p&gt;发布：2022-10-18 00:00:00&lt;/p&gt;&lt;p&gt;提交：2026-12-20 16:33:33&lt;/p&gt;",
+                    "published": "Sun, 20 Dec 2026 16:33:33 +0800"
                 },
                 {
                     "id": "1",
-                    "title": "[沉冰浮水]「小代码」Z-BlogPHP 插件开发之热重载演示（LiveReload）",
-                    "link": "https://www.bilibili.com/video/BV1eD4y147f3",
-                    "summary": "<p><a href=\"https://www.bilibili.com/video/BV1eD4y147f3\" rel=\"noreferrer\">「小代码」Z-BlogPHP 插件开发之热重载演示（LiveReload）</a></p><p>uid: 44744006 / bvid: BV1eD4y147f3</p><p>发布：2022-11-02 00:00:00</p><p>提交：2026-12-14 22:09:15</p>",
-                    "published": "Mon, 14 Dec 2026 22:09:15 +0800"
+                    "title": "[沉冰浮水]「小代码」Z-BlogPHP 插件开发功能点演示「合集向」",
+                    "link": "https://www.bilibili.com/video/BV1we4y1x7GQ",
+                    "summary": "&lt;p&gt;uid: 44744006 / bvid: BV1we4y1x7GQ&lt;/p&gt;&lt;p&gt;发布：2022-11-04 00:00:00&lt;/p&gt;&lt;p&gt;提交：2026-12-20 16:33:33&lt;/p&gt;",
+                    "published": "Sun, 20 Dec 2026 16:33:33 +0800"
                 },
                 {
                     "id": "2",
-                    "title": "[沉冰浮水]「小代码」Z-BlogPHP 插件开发功能点演示「合集向」",
-                    "link": "https://www.bilibili.com/video/BV1we4y1x7GQ",
-                    "summary": "<p><a href=\"https://www.bilibili.com/video/BV1we4y1x7GQ\" rel=\"noreferrer\">「小代码」Z-BlogPHP 插件开发功能点演示「合集向」</a></p><p>uid: 44744006 / bvid: BV1we4y1x7GQ</p><p>发布：2022-11-04 00:00:00</p><p>提交：2026-12-14 22:09:15</p>",
-                    "published": "Mon, 14 Dec 2026 22:09:15 +0800"
+                    "title": "[沉冰浮水]人物消失 Bug，钟离不见了「原神」「2023 彩灯节」",
+                    "link": "https://www.bilibili.com/video/BV1Ky4y197KW",
+                    "summary": "&lt;p&gt;uid: 44744006 / bvid: BV1Ky4y197KW&lt;/p&gt;&lt;p&gt;发布：2023-01-24 00:00:00&lt;/p&gt;&lt;p&gt;提交：2026-12-20 16:33:33&lt;/p&gt;",
+                    "published": "Sun, 20 Dec 2026 16:33:33 +0800"
                 },
                 {
                     "id": "3",
-                    "title": "[沉冰浮水]「水坑」关于一个能用但是错误的正则表达式",
-                    "link": "https://www.bilibili.com/video/BV1Z14y1V7MR",
-                    "summary": "<p><a href=\"https://www.bilibili.com/video/BV1Z14y1V7MR\" rel=\"noreferrer\">「水坑」关于一个能用但是错误的正则表达式</a></p><p>uid: 44744006 / bvid: BV1Z14y1V7MR</p><p>发布：2022-11-07 00:00:00</p><p>提交：2026-12-14 22:09:15</p>",
-                    "published": "Mon, 14 Dec 2026 22:09:15 +0800"
+                    "title": "[沉冰浮水]「游戏」奥德赛 - 转转运动的终点",
+                    "link": "https://www.bilibili.com/video/BV1e54y1371P",
+                    "summary": "&lt;p&gt;uid: 44744006 / bvid: BV1e54y1371P&lt;/p&gt;&lt;p&gt;发布：2023-03-02 00:00:00&lt;/p&gt;&lt;p&gt;提交：2026-12-20 16:33:33&lt;/p&gt;",
+                    "published": "Sun, 20 Dec 2026 16:33:33 +0800"
                 },
                 {
                     "id": "4",
-                    "title": "[沉冰浮水]沉冰浮水的2022通关之路竟然获得了这些成就......",
-                    "link": "https://www.bilibili.com/video/BV19e4y157hs",
-                    "summary": "<p><a href=\"https://www.bilibili.com/video/BV19e4y157hs\" rel=\"noreferrer\">沉冰浮水的2022通关之路竟然获得了这些成就......</a></p><p>uid: 44744006 / bvid: BV19e4y157hs</p><p>发布：2022-12-31 00:00:00</p><p>提交：2026-12-14 22:09:15</p>",
-                    "published": "Mon, 14 Dec 2026 22:09:15 +0800"
+                    "title": "[沉冰浮水]「水坑」开发 Z-BlogPHP 应用时实现自动刷新网页",
+                    "link": "https://www.bilibili.com/video/BV1vTMeetEEo",
+                    "summary": "&lt;p&gt;uid: 44744006 / bvid: BV1vTMeetEEo&lt;/p&gt;&lt;p&gt;发布：2024-05-12 00:00:00&lt;/p&gt;&lt;p&gt;提交：2026-12-20 16:33:33&lt;/p&gt;",
+                    "published": "Sun, 20 Dec 2026 16:33:33 +0800"
+                },
+                {
+                    "id": "5",
+                    "title": "[沉冰浮水]汪——240816",
+                    "link": "https://www.bilibili.com/video/BV1PCeKeBEaP",
+                    "summary": "&lt;p&gt;uid: 44744006 / bvid: BV1PCeKeBEaP&lt;/p&gt;&lt;p&gt;发布：2024-08-16 00:00:00&lt;/p&gt;&lt;p&gt;提交：2026-12-20 16:33:33&lt;/p&gt;",
+                    "published": "Sun, 20 Dec 2026 16:33:33 +0800"
+                },
+                {
+                    "id": "6",
+                    "title": "[沉冰浮水]「汪」装箱",
+                    "link": "https://www.bilibili.com/video/BV19NyrYdExX",
+                    "summary": "&lt;p&gt;uid: 44744006 / bvid: BV19NyrYdExX&lt;/p&gt;&lt;p&gt;发布：2024-10-24 00:00:00&lt;/p&gt;&lt;p&gt;提交：2026-12-20 16:33:33&lt;/p&gt;",
+                    "published": "Sun, 20 Dec 2026 16:33:33 +0800"
+                },
+                {
+                    "id": "7",
+                    "title": "[沉冰浮水]「汪」吃饱后果然需要点活动空间",
+                    "link": "https://www.bilibili.com/video/BV1JV15Y8Ef5",
+                    "summary": "&lt;p&gt;uid: 44744006 / bvid: BV1JV15Y8Ef5&lt;/p&gt;&lt;p&gt;发布：2024-10-28 00:00:00&lt;/p&gt;&lt;p&gt;提交：2026-12-20 16:33:33&lt;/p&gt;",
+                    "published": "Sun, 20 Dec 2026 16:33:33 +0800"
+                },
+                {
+                    "id": "8",
+                    "title": "[沉冰浮水]「汪」小白吃饭就一直比较菜",
+                    "link": "https://www.bilibili.com/video/BV19PDGYxEBV",
+                    "summary": "&lt;p&gt;uid: 44744006 / bvid: BV19PDGYxEBV&lt;/p&gt;&lt;p&gt;发布：2024-11-06 00:00:00&lt;/p&gt;&lt;p&gt;提交：2026-12-20 16:33:33&lt;/p&gt;",
+                    "published": "Sun, 20 Dec 2026 16:33:33 +0800"
+                },
+                {
+                    "id": "9",
+                    "title": "[沉冰浮水]「汪」日常记录-2024-11-06",
+                    "link": "https://www.bilibili.com/video/BV1tiD3Y1ETK",
+                    "summary": "&lt;p&gt;uid: 44744006 / bvid: BV1tiD3Y1ETK&lt;/p&gt;&lt;p&gt;发布：2024-11-06 00:00:00&lt;/p&gt;&lt;p&gt;提交：2026-12-20 16:33:33&lt;/p&gt;",
+                    "published": "Sun, 20 Dec 2026 16:33:33 +0800"
                 }
             ]
         }

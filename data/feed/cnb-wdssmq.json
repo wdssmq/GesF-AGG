@@ -2,21 +2,21 @@
     "sourceId": "cnb-wdssmq",
     "title": "wdssmq (沉冰浮水)@cnb",
     "sourceUrl": "https://cnb.cool/u/wdssmq",
-    "updated": "2026-12-20T09:49:37.993Z",
+    "updated": "2026-12-21T13:12:54.237Z",
     "entries": [
+        {
+            "id": "2133560824732430336",
+            "title": "ytecn/ytecn_yuandan",
+            "link": "https://cnb.cool/ytecn/ytecn_yuandan",
+            "summary": "Z-BlogPHP 测试站",
+            "published": "2026-12-21T09:21:03Z"
+        },
         {
             "id": "2078695076738121728",
             "title": "ytecn/docs-zblogphp",
             "link": "https://cnb.cool/ytecn/docs-zblogphp",
             "summary": "从零开始学习 Z-Blog 主题开发，支持社区共建。Z-Blog PHP 网站开发课程教学资源平台，涵盖环境搭建、后台管理、主题开发、插件配置、代码示例、SEO 优化等内容，配套完整的教学教案与速查参考手册，适合 PHP 初学者及 Z-Blog 开发者系统学习。",
             "published": "2026-12-20T07:13:17Z"
-        },
-        {
-            "id": "2133560824732430336",
-            "title": "ytecn/ytecn_yuandan",
-            "link": "https://cnb.cool/ytecn/ytecn_yuandan",
-            "summary": "",
-            "published": "2026-12-18T13:59:46Z"
         },
         {
             "id": "2121275418380865536",
