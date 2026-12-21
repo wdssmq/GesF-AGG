@@ -14,8 +14,10 @@ function flatten<T>(value: T | T[] | undefined): T[] {
 
 function text(value: any): string {
     if (value === undefined || value === null) return ''
-    if (typeof value === 'string') return value
-    return String(value['#text'] ?? value['@_href'] ?? '')
+    const raw = typeof value === 'string' ? value : String(value['#text'] ?? value['@_href'] ?? '')
+    if (!/<a\b/i.test(raw)) return raw
+    const plain = raw.replace(/<a\b[^>]*>([\s\S]*?)<\/a>/gi, (_, inner) => inner.replace(/<[^>]*>/g, ''))
+    return plain.replace(/https?:\/\/[^\s<]+/g, '「🔗 网址需进入原文查看」')
 }
 
 export function parseRss(body: string, format: SourceFormat): CacheEntry[] {
@@ -23,7 +25,10 @@ export function parseRss(body: string, format: SourceFormat): CacheEntry[] {
     if (format === 'json') {
         rows = (JSON.parse(body) as { items?: any[] }).items ?? []
     } else {
-        const doc = new XMLParser({ ignoreAttributes: false }).parse(body) as any
+        const doc = new XMLParser({
+            ignoreAttributes: false,
+            stopNodes: ['*.description', '*.summary', '*.content'],
+        }).parse(body) as any
         const root = doc.rss?.channel ?? doc.feed ?? {}
         rows = flatten(root.item ?? root.entry)
     }
