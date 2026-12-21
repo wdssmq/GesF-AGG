@@ -138,16 +138,12 @@ const { groups, active } = Astro.props as Props;
     sidebar.addEventListener("focusin", syncPinButton);
     sidebar.addEventListener("focusout", syncPinButton);
 
-    // 面板过渡期间禁用内部链接，过渡结束后恢复。
-    panel.addEventListener("transitionstart", (event) => {
-        if (event.target === panel && (event as TransitionEvent).propertyName === "transform") {
-            panel.dataset.ready = "false";
-        }
-    });
-    panel.addEventListener("transitionend", (event) => {
-        if (event.target === panel && (event as TransitionEvent).propertyName === "transform") {
+    // 点击悬停栏时禁用内部链接，过渡结束后恢复。
+    hoverBar.addEventListener("click", () => {
+        panel.dataset.ready = "false";
+        setTimeout(() => {
             panel.dataset.ready = "true";
-        }
+        }, 200);
     });
 
     if (readPin()) {
