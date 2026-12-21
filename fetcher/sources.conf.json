@@ -2,6 +2,19 @@
     "limit": 100,
     "groups": [
         {
+            "id": "murmur",
+            "title": "碎碎念",
+            "sources": [
+                {
+                    "id": "mastodon-wdssmq",
+                    "title": "沉冰浮水@wxw.moe",
+                    "url": "https://www.wxw.moe/@wdssmq.rss",
+                    "homepage": "https://www.wxw.moe/@wdssmq",
+                    "format": "rss"
+                }
+            ]
+        },
+        {
             "id": "article",
             "title": "文章",
             "sources": [
