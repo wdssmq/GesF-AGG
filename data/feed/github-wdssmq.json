@@ -2,21 +2,21 @@
     "sourceId": "github-wdssmq",
     "title": "wdssmq (沉冰浮水)@github",
     "sourceUrl": "https://github.com/wdssmq",
-    "updated": "2026-12-21T13:12:52.227Z",
+    "updated": "2026-12-22T01:14:09.740Z",
     "entries": [
-        {
-            "id": "217961292",
-            "title": "wdssmq/userscript",
-            "link": "https://github.com/wdssmq/userscript",
-            "summary": "各种「GM_脚本」",
-            "published": "2026-12-21T13:11:53Z"
-        },
         {
             "id": "1496163397",
             "title": "wdssmq/GesF-AGG",
             "link": "https://github.com/wdssmq/GesF-AGG",
             "summary": "用来记录和聚合各种折腾的东西，代码，文章或视频什么的…",
-            "published": "2026-12-21T13:01:44Z"
+            "published": "2026-12-21T13:33:56Z"
+        },
+        {
+            "id": "217961292",
+            "title": "wdssmq/userscript",
+            "link": "https://github.com/wdssmq/userscript",
+            "summary": "各种「GM_脚本」",
+            "published": "2026-12-21T13:13:46Z"
         },
         {
             "id": "1408301503",

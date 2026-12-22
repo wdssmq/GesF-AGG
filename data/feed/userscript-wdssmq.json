@@ -2,21 +2,14 @@
     "sourceId": "userscript-wdssmq",
     "title": "沉冰浮水@userscript",
     "sourceUrl": "https://userscript.canihave.fun",
-    "updated": "2026-12-20T09:49:41.869Z",
+    "updated": "2026-12-22T01:14:14.178Z",
     "entries": [
         {
-            "id": "bilibili",
-            "title": "「bilibili」水水自用 | B 币领取提醒、播放进度更新至网址等",
-            "link": "https://github.com/wdssmq/userscript/tree/main/packages/bilibili#readme",
-            "summary": "B 币领取提醒、稍后再看列表导出为 *.url ……",
-            "published": "2026-09-24T11:35:51.000Z"
-        },
-        {
-            "id": "bilibili-chat",
-            "title": "B 站直播间网页变「聊天群」",
-            "link": "https://github.com/wdssmq/userscript/tree/main/packages/bilibili-chat#readme",
-            "summary": "清除直播间聊天群左边的「空黑」区域",
-            "published": "2026-11-13T16:29:38.000Z"
+            "id": "later-url",
+            "title": "「水水」收集各种待看链接到远程服务器",
+            "link": "https://github.com/wdssmq/userscript/tree/main/packages/later-url#readme",
+            "summary": "收集 B 站视频等链接到远程服务器，以用于 RSS 订阅",
+            "published": "2026-12-20T16:56:04.000Z"
         },
         {
             "id": "cnb-cool",
@@ -26,11 +19,11 @@
             "published": "2026-12-10T22:48:35.000Z"
         },
         {
-            "id": "comic",
-            "title": "「漫画」打包下载",
-            "link": "https://github.com/wdssmq/userscript/tree/main/packages/comic#readme",
-            "summary": "按章节打包下载漫画柜的资源，自用为主",
-            "published": "2026-09-24T11:32:17.000Z"
+            "id": "bilibili-chat",
+            "title": "B 站直播间网页变「聊天群」",
+            "link": "https://github.com/wdssmq/userscript/tree/main/packages/bilibili-chat#readme",
+            "summary": "清除直播间聊天群左边的「空黑」区域",
+            "published": "2026-11-13T16:29:38.000Z"
         },
         {
             "id": "copy",
@@ -38,6 +31,34 @@
             "link": "https://github.com/wdssmq/userscript/tree/main/packages/copy#readme",
             "summary": "复制当前页面标题及网址，支持复制为 HTML 及 Markdown。",
             "published": "2026-10-19T11:15:09.000Z"
+        },
+        {
+            "id": "zbp_devtools",
+            "title": "「Z-Blog」开发者工具（应用中心）",
+            "link": "https://github.com/wdssmq/userscript/tree/main/packages/zbp_DevTools#readme",
+            "summary": "含订单搜索，附带隐藏未付订单，应用审核回显；",
+            "published": "2026-10-03T21:38:53.000Z"
+        },
+        {
+            "id": "zbp-xiuno",
+            "title": "「Z-Blog」论坛辅助",
+            "link": "https://github.com/wdssmq/userscript/tree/main/packages/zbp-xiuno#readme",
+            "summary": "针对 Z-Blog 官方论坛的辅助脚本",
+            "published": "2026-09-29T14:00:29.000Z"
+        },
+        {
+            "id": "bilibili",
+            "title": "「bilibili」水水自用 | B 币领取提醒、播放进度更新至网址等",
+            "link": "https://github.com/wdssmq/userscript/tree/main/packages/bilibili#readme",
+            "summary": "B 币领取提醒、稍后再看列表导出为 *.url ……",
+            "published": "2026-09-24T11:35:51.000Z"
+        },
+        {
+            "id": "comic",
+            "title": "「漫画」打包下载",
+            "link": "https://github.com/wdssmq/userscript/tree/main/packages/comic#readme",
+            "summary": "按章节打包下载漫画柜的资源，自用为主",
+            "published": "2026-09-24T11:32:17.000Z"
         },
         {
             "id": "cutnotehelper",
@@ -52,20 +73,6 @@
             "link": "https://github.com/wdssmq/userscript/tree/main/packages/feedly#readme",
             "summary": "新标签页打开条目时自动标记为已读，收藏计数",
             "published": "2026-09-24T11:32:17.000Z"
-        },
-        {
-            "id": "gesf-note",
-            "title": "「水水」GesF-Note",
-            "link": "https://github.com/wdssmq/userscript/tree/main/packages/gesf-note#readme",
-            "summary": "收集各种作品信息发送至 GitHub Issues",
-            "published": "2025-09-08T17:31:43.000Z"
-        },
-        {
-            "id": "later-url",
-            "title": "「水水」收集各种待看链接到远程服务器",
-            "link": "https://github.com/wdssmq/userscript/tree/main/packages/later-url#readme",
-            "summary": "收集 B 站视频等链接到远程服务器，以用于 RSS 订阅",
-            "published": "2026-12-20T16:56:04.000Z"
         },
         {
             "id": "mikan_proj",
@@ -110,13 +117,6 @@
             "published": "2026-09-24T11:32:17.000Z"
         },
         {
-            "id": "zbp_devtools",
-            "title": "「Z-Blog」开发者工具（应用中心）",
-            "link": "https://github.com/wdssmq/userscript/tree/main/packages/zbp_DevTools#readme",
-            "summary": "含订单搜索，附带隐藏未付订单，应用审核回显；",
-            "published": "2026-10-03T21:38:53.000Z"
-        },
-        {
             "id": "zbp_edit",
             "title": "「Z-Blog」前台编辑文章入口",
             "link": "https://github.com/wdssmq/userscript/tree/main/packages/zbp_edit#readme",
@@ -138,11 +138,11 @@
             "published": "2026-09-24T11:32:17.000Z"
         },
         {
-            "id": "zbp-xiuno",
-            "title": "「Z-Blog」论坛辅助",
-            "link": "https://github.com/wdssmq/userscript/tree/main/packages/zbp-xiuno#readme",
-            "summary": "针对 Z-Blog 官方论坛的辅助脚本",
-            "published": "2026-09-29T14:00:29.000Z"
+            "id": "gesf-note",
+            "title": "「水水」GesF-Note",
+            "link": "https://github.com/wdssmq/userscript/tree/main/packages/gesf-note#readme",
+            "summary": "收集各种作品信息发送至 GitHub Issues",
+            "published": "2025-09-08T17:31:43.000Z"
         }
     ]
 }
