@@ -2,14 +2,14 @@
     "sourceId": "cnb-wdssmq",
     "title": "wdssmq (沉冰浮水)@cnb",
     "sourceUrl": "https://cnb.cool/u/wdssmq",
-    "updated": "2026-12-21T13:12:54.237Z",
+    "updated": "2026-12-22T23:44:17.945Z",
     "entries": [
         {
             "id": "2133560824732430336",
             "title": "ytecn/ytecn_yuandan",
             "link": "https://cnb.cool/ytecn/ytecn_yuandan",
             "summary": "Z-BlogPHP 测试站",
-            "published": "2026-12-21T09:21:03Z"
+            "published": "2026-12-22T03:16:33Z"
         },
         {
             "id": "2078695076738121728",
@@ -101,13 +101,6 @@
             "link": "https://cnb.cool/GesF-Lib/zbp-app-lint",
             "summary": "wdssmq/zbp-app-lint 的 cnb 版",
             "published": "2026-12-05T16:08:56Z"
-        },
-        {
-            "id": "2107428551510589440",
-            "title": "ytecn/zblog-agent-skills",
-            "link": "https://cnb.cool/ytecn/zblog-agent-skills",
-            "summary": "面向 AI 编码助手的 Z-BlogPHP 开发技能。覆盖项目识别、主题、插件、模板、Hook、数据库、API、后台和安全开发。",
-            "published": "2026-12-02T06:29:08Z"
         },
         {
             "id": "2111800680117084160",
@@ -227,6 +220,13 @@
             "link": "https://cnb.cool/ytecn/ytecn",
             "summary": "",
             "published": "2026-08-13T02:15:17Z"
+        },
+        {
+            "id": "2107428551510589440",
+            "title": "ytecn/zblog-agent-skills",
+            "link": "https://cnb.cool/ytecn/zblog-agent-skills",
+            "summary": "面向 AI 编码助手的 Z-BlogPHP 开发技能。覆盖项目识别、主题、插件、模板、Hook、数据库、API、后台和安全开发。",
+            "published": "2026-12-02T06:29:08Z"
         }
     ]
 }
