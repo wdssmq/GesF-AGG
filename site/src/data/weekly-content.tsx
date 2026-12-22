@@ -17,6 +17,11 @@ export function escapeXml(value: string): string {
     return value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;')
 }
 
+/** 保留摘要中的 HTML 标签，仅转义可能破坏 XML 的裸 & */
+function safeHtml(value: string): string {
+    return value.replace(/&(?!(?:amp|lt|gt|quot|apos|#\d+|#x[\da-f]+);)/gi, '&amp;')
+}
+
 type Child = string | Child[]
 const text = (child: Child): string => Array.isArray(child) ? child.map(text).join('') : String(child ?? '')
 
@@ -45,7 +50,7 @@ export function renderWeeklyContent(digest: WeeklyDigest): string {
                     {group.entries.map(entry => (
                         <Fragment>
                             <p><a href={entry.link}>{escapeXml(entry.title)}</a></p>
-                            <div>{escapeXml(entry.summary)}</div>
+                            <div>{safeHtml(entry.summary)}</div>
                             {/* <small>{escapeXml(entry.published)}</small> */}
                         </Fragment>
                     ))}
