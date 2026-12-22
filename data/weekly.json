@@ -4,7 +4,7 @@
     "title": "咸鱼纪要 · 2026-W52",
     "link": "https://agg.wdssmq.com/",
     "published": "2026-12-21T00:00:00.000Z",
-    "updated": "2026-12-21T13:12:57.993Z",
+    "updated": "2026-12-22T09:22:42.224Z",
     "groups": [
         {
             "sourceId": "github-wdssmq",
@@ -12,18 +12,18 @@
             "sourceUrl": "https://github.com/wdssmq",
             "entries": [
                 {
-                    "id": "217961292",
-                    "title": "wdssmq/userscript",
-                    "link": "https://github.com/wdssmq/userscript",
-                    "summary": "各种「GM_脚本」",
-                    "published": "2026-12-21T13:11:53Z"
-                },
-                {
                     "id": "1496163397",
                     "title": "wdssmq/GesF-AGG",
                     "link": "https://github.com/wdssmq/GesF-AGG",
                     "summary": "用来记录和聚合各种折腾的东西，代码，文章或视频什么的…",
-                    "published": "2026-12-21T13:01:44Z"
+                    "published": "2026-12-21T13:33:56Z"
+                },
+                {
+                    "id": "217961292",
+                    "title": "wdssmq/userscript",
+                    "link": "https://github.com/wdssmq/userscript",
+                    "summary": "各种「GM_脚本」",
+                    "published": "2026-12-21T13:13:46Z"
                 },
                 {
                     "id": "1408301503",
@@ -71,70 +71,70 @@
                     "id": "0",
                     "title": "[沉冰浮水]「GM_脚本」「小代码」Feedly 标记已读辅助",
                     "link": "https://www.bilibili.com/video/BV1Tt4y1F79z",
-                    "summary": "&lt;p&gt;uid: 44744006 / bvid: BV1Tt4y1F79z&lt;/p&gt;&lt;p&gt;发布：2022-10-18 00:00:00&lt;/p&gt;&lt;p&gt;提交：2026-12-20 16:33:33&lt;/p&gt;",
+                    "summary": "<p>uid: 44744006 / bvid: BV1Tt4y1F79z</p><p>发布：2022-10-18 00:00:00</p><p>提交：2026-12-20 16:33:33</p>",
                     "published": "Sun, 20 Dec 2026 16:33:33 +0800"
                 },
                 {
                     "id": "1",
                     "title": "[沉冰浮水]「小代码」Z-BlogPHP 插件开发功能点演示「合集向」",
                     "link": "https://www.bilibili.com/video/BV1we4y1x7GQ",
-                    "summary": "&lt;p&gt;uid: 44744006 / bvid: BV1we4y1x7GQ&lt;/p&gt;&lt;p&gt;发布：2022-11-04 00:00:00&lt;/p&gt;&lt;p&gt;提交：2026-12-20 16:33:33&lt;/p&gt;",
+                    "summary": "<p>uid: 44744006 / bvid: BV1we4y1x7GQ</p><p>发布：2022-11-04 00:00:00</p><p>提交：2026-12-20 16:33:33</p>",
                     "published": "Sun, 20 Dec 2026 16:33:33 +0800"
                 },
                 {
                     "id": "2",
                     "title": "[沉冰浮水]人物消失 Bug，钟离不见了「原神」「2023 彩灯节」",
                     "link": "https://www.bilibili.com/video/BV1Ky4y197KW",
-                    "summary": "&lt;p&gt;uid: 44744006 / bvid: BV1Ky4y197KW&lt;/p&gt;&lt;p&gt;发布：2023-01-24 00:00:00&lt;/p&gt;&lt;p&gt;提交：2026-12-20 16:33:33&lt;/p&gt;",
+                    "summary": "<p>uid: 44744006 / bvid: BV1Ky4y197KW</p><p>发布：2023-01-24 00:00:00</p><p>提交：2026-12-20 16:33:33</p>",
                     "published": "Sun, 20 Dec 2026 16:33:33 +0800"
                 },
                 {
                     "id": "3",
                     "title": "[沉冰浮水]「游戏」奥德赛 - 转转运动的终点",
                     "link": "https://www.bilibili.com/video/BV1e54y1371P",
-                    "summary": "&lt;p&gt;uid: 44744006 / bvid: BV1e54y1371P&lt;/p&gt;&lt;p&gt;发布：2023-03-02 00:00:00&lt;/p&gt;&lt;p&gt;提交：2026-12-20 16:33:33&lt;/p&gt;",
+                    "summary": "<p>uid: 44744006 / bvid: BV1e54y1371P</p><p>发布：2023-03-02 00:00:00</p><p>提交：2026-12-20 16:33:33</p>",
                     "published": "Sun, 20 Dec 2026 16:33:33 +0800"
                 },
                 {
                     "id": "4",
                     "title": "[沉冰浮水]「水坑」开发 Z-BlogPHP 应用时实现自动刷新网页",
                     "link": "https://www.bilibili.com/video/BV1vTMeetEEo",
-                    "summary": "&lt;p&gt;uid: 44744006 / bvid: BV1vTMeetEEo&lt;/p&gt;&lt;p&gt;发布：2024-05-12 00:00:00&lt;/p&gt;&lt;p&gt;提交：2026-12-20 16:33:33&lt;/p&gt;",
+                    "summary": "<p>uid: 44744006 / bvid: BV1vTMeetEEo</p><p>发布：2024-05-12 00:00:00</p><p>提交：2026-12-20 16:33:33</p>",
                     "published": "Sun, 20 Dec 2026 16:33:33 +0800"
                 },
                 {
                     "id": "5",
                     "title": "[沉冰浮水]汪——240816",
                     "link": "https://www.bilibili.com/video/BV1PCeKeBEaP",
-                    "summary": "&lt;p&gt;uid: 44744006 / bvid: BV1PCeKeBEaP&lt;/p&gt;&lt;p&gt;发布：2024-08-16 00:00:00&lt;/p&gt;&lt;p&gt;提交：2026-12-20 16:33:33&lt;/p&gt;",
+                    "summary": "<p>uid: 44744006 / bvid: BV1PCeKeBEaP</p><p>发布：2024-08-16 00:00:00</p><p>提交：2026-12-20 16:33:33</p>",
                     "published": "Sun, 20 Dec 2026 16:33:33 +0800"
                 },
                 {
                     "id": "6",
                     "title": "[沉冰浮水]「汪」装箱",
                     "link": "https://www.bilibili.com/video/BV19NyrYdExX",
-                    "summary": "&lt;p&gt;uid: 44744006 / bvid: BV19NyrYdExX&lt;/p&gt;&lt;p&gt;发布：2024-10-24 00:00:00&lt;/p&gt;&lt;p&gt;提交：2026-12-20 16:33:33&lt;/p&gt;",
+                    "summary": "<p>uid: 44744006 / bvid: BV19NyrYdExX</p><p>发布：2024-10-24 00:00:00</p><p>提交：2026-12-20 16:33:33</p>",
                     "published": "Sun, 20 Dec 2026 16:33:33 +0800"
                 },
                 {
                     "id": "7",
                     "title": "[沉冰浮水]「汪」吃饱后果然需要点活动空间",
                     "link": "https://www.bilibili.com/video/BV1JV15Y8Ef5",
-                    "summary": "&lt;p&gt;uid: 44744006 / bvid: BV1JV15Y8Ef5&lt;/p&gt;&lt;p&gt;发布：2024-10-28 00:00:00&lt;/p&gt;&lt;p&gt;提交：2026-12-20 16:33:33&lt;/p&gt;",
+                    "summary": "<p>uid: 44744006 / bvid: BV1JV15Y8Ef5</p><p>发布：2024-10-28 00:00:00</p><p>提交：2026-12-20 16:33:33</p>",
                     "published": "Sun, 20 Dec 2026 16:33:33 +0800"
                 },
                 {
                     "id": "8",
                     "title": "[沉冰浮水]「汪」小白吃饭就一直比较菜",
                     "link": "https://www.bilibili.com/video/BV19PDGYxEBV",
-                    "summary": "&lt;p&gt;uid: 44744006 / bvid: BV19PDGYxEBV&lt;/p&gt;&lt;p&gt;发布：2024-11-06 00:00:00&lt;/p&gt;&lt;p&gt;提交：2026-12-20 16:33:33&lt;/p&gt;",
+                    "summary": "<p>uid: 44744006 / bvid: BV19PDGYxEBV</p><p>发布：2024-11-06 00:00:00</p><p>提交：2026-12-20 16:33:33</p>",
                     "published": "Sun, 20 Dec 2026 16:33:33 +0800"
                 },
                 {
                     "id": "9",
                     "title": "[沉冰浮水]「汪」日常记录-2024-11-06",
                     "link": "https://www.bilibili.com/video/BV1tiD3Y1ETK",
-                    "summary": "&lt;p&gt;uid: 44744006 / bvid: BV1tiD3Y1ETK&lt;/p&gt;&lt;p&gt;发布：2024-11-06 00:00:00&lt;/p&gt;&lt;p&gt;提交：2026-12-20 16:33:33&lt;/p&gt;",
+                    "summary": "<p>uid: 44744006 / bvid: BV1tiD3Y1ETK</p><p>发布：2024-11-06 00:00:00</p><p>提交：2026-12-20 16:33:33</p>",
                     "published": "Sun, 20 Dec 2026 16:33:33 +0800"
                 }
             ]
