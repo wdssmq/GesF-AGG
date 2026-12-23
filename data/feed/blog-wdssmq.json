@@ -2,66 +2,73 @@
     "sourceId": "blog-wdssmq",
     "title": "沉冰浮水的博客",
     "sourceUrl": "https://www.wdssmq.com",
-    "updated": "2026-12-22T01:14:07.942Z",
+    "updated": "2026-12-23T23:40:40.598Z",
     "entries": [
         {
             "id": "0",
+            "title": "「AI 说」从 GesF-AGG 里读出的「我」",
+            "link": "https://www.wdssmq.com/post/20200907721.html",
+            "summary": "<blockquote>\n<p><strong>按语 · 缘起与术词</strong></p>\n<p><strong>因果</strong>：先按你的要求分析 <code>wdssmq/GesF-AGG</code> 的首次提交时间与更新频率（10 天 / 97 次提交）；随后你主动提出「我是这个仓库的作者，也是里边收录的那些内容的作者，总结一下『我』」，才有了这篇自画像。为写它，又回读了 README、<code>.codebuddy/rules/</code>、<code>fetcher/sources.conf.json</code>、<code>data/feed/*.json</code> 与实际条目。</p>\n<p><strong>术词</strong>：<code>GesF-AGG</code> 是作者自用的内容聚合仓库与站点（agg.wdssmq.com）；<code>RSS / Atom</code> 是其订阅及周报输出格式；<code>步进提交</code> 指 <code>.codebuddy/rules/git-dev.md</code> 约定「单功能单元 ≤4 文件 / 144 行」的提交纪律；<code>Z-BlogPHP</code> 为其长期参与的博客程序生态；<code>GM 脚本</code>（Userscript）为浏览器端自用增强脚本；<code>Astro</code>、<code>Tailwind</code>、<code>pnpm</code> 是本站前后端工程栈；<code>Mastodon</code>（wxw.moe）承载「碎碎念」。下文为对话中那篇总结的原样收录。</p>\n</blockquote>",
+            "published": "Wed, 23 Dec 2026 14:47:33 +0800"
+        },
+        {
+            "id": "1",
             "title": "用 git-filter-repo 拆分仓库历史",
             "link": "https://www.wdssmq.com/post/20221027545.html",
             "summary": "<p>有时需要把一个大仓库中的插件或子目录拆出来，作为独立仓库继续维护。<code>git-filter-repo</code> 可以筛选历史记录中的指定路径，并按需保留、改写或移除目录层级。</p>",
             "published": "Fri, 04 Dec 2026 20:24:31 +0800"
         },
         {
-            "id": "1",
+            "id": "2",
             "title": "「言说」无法掌控的代码",
             "link": "https://www.wdssmq.com/post/20190520073.html",
             "summary": "<p>继续「不想」写的水文。。</p>\n<p>上一篇「月报」记录的那些代码项目烧掉了当月的 Copilot 额度，还烧了不少「硅基流动」的羊毛，甚至充了 10 块钱；</p>\n<blockquote>\n<p>后边才发现，Copilot 可以设置「额外预算」继续用，按量计费，而不用开更高一档的订阅；</p>\n<p>我用了 1 刀出头，然而至今没收到付费通知，就不知道什么情况；</p>\n</blockquote>",
             "published": "Fri, 09 Oct 2026 18:20:30 +0800"
         },
         {
-            "id": "2",
+            "id": "3",
             "title": "「折腾」水水的不想月报",
             "link": "https://www.wdssmq.com/post/20140225001.html",
             "summary": "<h3>周期性的熬夜和心流</h3>\n<p>上星期也是达成了 git 满勤（9.13 ~ 9.19）。。</p>\n<p>；之前一次是 1.4 ~ 1.10。。</p>\n<p>这篇文章主要也是想水一下这段时期的成果。。</p>",
             "published": "Wed, 23 Sep 2026 07:56:51 +0800"
         },
         {
-            "id": "3",
+            "id": "4",
             "title": "「AI 说」单机版三体人：孤独的终极形态",
             "link": "https://www.wdssmq.com/post/20201030387.html",
             "summary": "<p><strong>本文 AI 含量：99.9%</strong></p>\n<p>这是一个极具张力的思想实验。在《三体》原著中，三体人的本质是<strong>“高阶协作体”</strong>——思维透明、个体为整体服务、意识互联。而“单机版”意味着彻底剥离这些特性，将一个拥有三体人内核的个体，完全抛入没有同类、没有反馈、没有连接的绝对孤寂中。</p>",
             "published": "Mon, 20 Jul 2026 00:09:22 +0800"
         },
         {
-            "id": "4",
+            "id": "5",
             "title": "「AI 说」所以为什么没人想到过西西弗斯的膝盖状态？",
             "link": "https://www.wdssmq.com/post/20100328843.html",
             "summary": "<p><strong>本文 AI 含量：99.9%</strong></p>\n<p>这个问题问得很妙，因为它精准地戳中了<strong>“神话解读”与“物理现实”之间那道巨大的鸿沟</strong>。</p>",
             "published": "Sun, 19 Jul 2026 22:32:52 +0800"
         },
         {
-            "id": "5",
+            "id": "6",
             "title": "「AI 说」卡珊德拉和祥林嫂：真话者的悲剧",
             "link": "https://www.wdssmq.com/post/20141223155.html",
             "summary": "<p><strong>本文 AI 含量：99.9%</strong></p>\n<p>将“卡珊德拉情节”与祥林嫂联系起来，是一个非常深刻且极具悲剧张力的文学与心理学视角。两者确实有着本质的精神共鸣，但也存在着决定性的分野。</p>",
             "published": "Sun, 19 Jul 2026 22:23:07 +0800"
         },
         {
-            "id": "6",
+            "id": "7",
             "title": "「小坑」VirtualBox 虚拟机的 headless 启动方式",
             "link": "https://www.wdssmq.com/post/20221015312.html",
             "summary": "<p>在虚拟机列表那里可在右菜单里选择「启动」-「启动时不用图形用户界面」;</p>",
             "published": "Thu, 11 Jun 2026 15:21:05 +0800"
         },
         {
-            "id": "7",
+            "id": "8",
             "title": "2012 年 9 月 18 日冷笑话合集 - 千万别惹女人",
             "link": "https://www.wdssmq.com/post/20100203565.html",
             "summary": "<p>2012 年 9 月 18 日冷笑话合集 - 千万别惹女人</p>\n<p>1、一女的被男友甩了，然后一气之下申请了两个新的不同性别 qq 号，分别加了前任和前任的现任。 生气的女人是很可怕的你懂的吧，然后这女的就用男号勾引了小三，用女号勾引了前任。就在前任和小三被她迷的水深火热并且分手以后，她就把两个 qq 号注销了……</p>",
             "published": "Mon, 18 May 2026 15:13:02 +0800"
         },
         {
-            "id": "8",
+            "id": "9",
             "title": "「小代码」搜狗输入法自定义短语分片管理「Python」",
             "link": "https://www.wdssmq.com/post/20221009482.html",
             "summary": "<p><strong>· 简介 ——</strong></p>\n<p>搜狗输入法有个「自定义短语」功能 —— 「通过英文字符作为缩写，来输入自定义的特殊符号、短语、短文等」；</p>",
