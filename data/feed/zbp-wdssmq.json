@@ -2,7 +2,7 @@
     "sourceId": "zbp-wdssmq",
     "title": "沉冰浮水@Z-Blog 应用中心",
     "sourceUrl": "https://app.zblogcn.com/?auth=6401c4a7-89cd-48f9-a68b-d6464d8c3bc8",
-    "updated": "2026-12-20T22:11:48.642Z",
+    "updated": "2026-12-24T23:23:08.965Z",
     "entries": [
         {
             "id": "zbp-54100",
@@ -86,7 +86,7 @@
             "title": "「水水」后台管理模板化",
             "link": "https://app.zblogcn.com/?id=47359",
             "summary": "重写后台管理逻辑，不改 UI",
-            "published": "2026-05-03T16:04:25+08:00"
+            "published": ""
         }
     ]
 }
