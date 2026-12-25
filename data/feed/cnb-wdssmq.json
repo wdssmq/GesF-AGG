@@ -2,21 +2,35 @@
     "sourceId": "cnb-wdssmq",
     "title": "wdssmq (沉冰浮水)@cnb",
     "sourceUrl": "https://cnb.cool/u/wdssmq",
-    "updated": "2026-12-23T23:40:46.674Z",
+    "updated": "2026-12-25T23:22:05.783Z",
     "entries": [
         {
-            "id": "2114211961453326336",
-            "title": "zblogcn/developer-application",
-            "link": "https://cnb.cool/zblogcn/developer-application",
-            "summary": "Z-BlogPHP 开发者申请……",
-            "published": "2026-12-23T12:54:47Z"
+            "id": "2120934642195107840",
+            "title": "ytecn/zbp-site-deploy",
+            "link": "https://cnb.cool/ytecn/zbp-site-deploy",
+            "summary": "Z-BlogPHP 测试站一键部署",
+            "published": "2026-12-25T17:22:27Z"
         },
         {
             "id": "2120546147622449152",
             "title": "GesF-Lib/zbp-site-deploy",
             "link": "https://cnb.cool/GesF-Lib/zbp-site-deploy",
             "summary": "在 cnb.cool 云服务器中快速部署 Z-BlogPHP 站点用于测试",
-            "published": "2026-12-23T10:36:53Z"
+            "published": "2026-12-25T09:34:21Z"
+        },
+        {
+            "id": "2136257542354997248",
+            "title": "ytecn/zblog-hexo-template",
+            "link": "https://cnb.cool/ytecn/zblog-hexo-template",
+            "summary": "zblog-hexo-template",
+            "published": "2026-12-25T05:19:17Z"
+        },
+        {
+            "id": "2114211961453326336",
+            "title": "zblogcn/developer-application",
+            "link": "https://cnb.cool/zblogcn/developer-application",
+            "summary": "Z-BlogPHP 开发者申请……",
+            "published": "2026-12-23T12:54:47Z"
         },
         {
             "id": "2135648659209560064",
@@ -115,13 +129,6 @@
             "link": "https://cnb.cool/GesF-Lib/git-tutorial",
             "summary": "水水的 Git 教程；",
             "published": "2026-12-18T06:28:08Z"
-        },
-        {
-            "id": "2120934642195107840",
-            "title": "ytecn/zbp-site-deploy",
-            "link": "https://cnb.cool/ytecn/zbp-site-deploy",
-            "summary": "Z-BlogPHP 测试站一键部署",
-            "published": "2026-12-17T13:45:03Z"
         },
         {
             "id": "2125502300252274688",
