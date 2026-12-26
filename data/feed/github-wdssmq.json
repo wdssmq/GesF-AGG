@@ -2,28 +2,42 @@
     "sourceId": "github-wdssmq",
     "title": "wdssmq (沉冰浮水)@github",
     "sourceUrl": "https://github.com/wdssmq",
-    "updated": "2026-12-24T23:23:04.673Z",
+    "updated": "2026-12-26T22:39:09.272Z",
     "entries": [
         {
             "id": "334015728",
             "title": "wdssmq/Markdown-To-Z-Blog",
             "link": "https://github.com/wdssmq/Markdown-To-Z-Blog",
             "summary": "使用 GitHub Actions + Markdown 更新 Z-Blog 博客。#md2zb",
-            "published": "2026-12-24T16:25:22Z"
-        },
-        {
-            "id": "1496163397",
-            "title": "wdssmq/GesF-AGG",
-            "link": "https://github.com/wdssmq/GesF-AGG",
-            "summary": "用来记录和聚合各种折腾的东西，代码，文章或视频什么的…",
-            "published": "2026-12-23T23:40:57Z"
+            "published": "2026-12-26T09:42:32Z"
         },
         {
             "id": "497908414",
             "title": "wdssmq/blog-hexo",
             "link": "https://github.com/wdssmq/blog-hexo",
             "summary": "个人博客文章的 Hexo 构建",
-            "published": "2026-12-23T19:00:05Z"
+            "published": "2026-12-26T07:14:12Z"
+        },
+        {
+            "id": "611239967",
+            "title": "wdssmq/maupassant-hexo",
+            "link": "https://github.com/wdssmq/maupassant-hexo",
+            "summary": "A simple Hexo theme forked from icylogic.",
+            "published": "2026-12-26T07:13:12Z"
+        },
+        {
+            "id": "1496163397",
+            "title": "wdssmq/GesF-AGG",
+            "link": "https://github.com/wdssmq/GesF-AGG",
+            "summary": "用来记录和聚合各种折腾的东西，代码，文章或视频什么的…",
+            "published": "2026-12-25T23:22:09Z"
+        },
+        {
+            "id": "1384750531",
+            "title": "wdssmq/zbp_LinksManage",
+            "link": "https://github.com/wdssmq/zbp_LinksManage",
+            "summary": "Z-BlogPHP 插件：链接模块管理",
+            "published": "2026-12-25T10:23:21Z"
         },
         {
             "id": "332633443",
@@ -45,13 +59,6 @@
             "link": "https://github.com/wdssmq/zbp_odd_Later",
             "summary": "一个收集 B 站视频链接的「奇怪插件」 For Z-BlogPHP",
             "published": "2026-12-20T09:09:58Z"
-        },
-        {
-            "id": "611239967",
-            "title": "wdssmq/maupassant-hexo",
-            "link": "https://github.com/wdssmq/maupassant-hexo",
-            "summary": "A simple Hexo theme forked from icylogic.",
-            "published": "2026-12-19T14:31:41Z"
         },
         {
             "id": "820766146",

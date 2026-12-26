@@ -2,8 +2,15 @@
     "sourceId": "zbp-wdssmq",
     "title": "沉冰浮水@Z-Blog 应用中心",
     "sourceUrl": "https://app.zblogcn.com/?auth=6401c4a7-89cd-48f9-a68b-d6464d8c3bc8",
-    "updated": "2026-12-24T23:23:08.965Z",
+    "updated": "2026-12-26T22:39:17.750Z",
     "entries": [
+        {
+            "id": "zbp-1873",
+            "title": "链接模块管理",
+            "link": "https://app.zblogcn.com/?id=1873",
+            "summary": "表单化管理导航、友情链接等",
+            "published": "2026-12-25T18:24:47+08:00"
+        },
         {
             "id": "zbp-54100",
             "title": "「水水」开发工具箱",
@@ -31,13 +38,6 @@
             "link": "https://app.zblogcn.com/?id=15575",
             "summary": "一个并不能证明什么的插件",
             "published": "2026-09-28T11:48:05+08:00"
-        },
-        {
-            "id": "zbp-1873",
-            "title": "链接模块管理",
-            "link": "https://app.zblogcn.com/?id=1873",
-            "summary": "表单化管理导航、友情链接等",
-            "published": "2026-09-24T14:10:39+08:00"
         },
         {
             "id": "zbp-53839",
@@ -86,7 +86,7 @@
             "title": "「水水」后台管理模板化",
             "link": "https://app.zblogcn.com/?id=47359",
             "summary": "重写后台管理逻辑，不改 UI",
-            "published": ""
+            "published": "2026-05-03T16:04:25+08:00"
         }
     ]
 }
