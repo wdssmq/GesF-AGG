@@ -2,21 +2,35 @@
     "sourceId": "github-wdssmq",
     "title": "wdssmq (沉冰浮水)@github",
     "sourceUrl": "https://github.com/wdssmq",
-    "updated": "2026-12-27T22:48:47.431Z",
+    "updated": "2026-12-29T02:14:27.344Z",
     "entries": [
         {
-            "id": "497908414",
-            "title": "wdssmq/blog-hexo",
-            "link": "https://github.com/wdssmq/blog-hexo",
-            "summary": "个人博客文章的 Hexo 构建",
-            "published": "2026-12-27T19:00:05Z"
+            "id": "733519262",
+            "title": "wdssmq/later-url-cf",
+            "link": "https://github.com/wdssmq/later-url-cf",
+            "summary": "使用 Cloudflare Workers KV 存储服务收集网址并以 RSS 输出；",
+            "published": "2026-12-28T14:47:08Z"
+        },
+        {
+            "id": "217961292",
+            "title": "wdssmq/userscript",
+            "link": "https://github.com/wdssmq/userscript",
+            "summary": "各种「GM_脚本」",
+            "published": "2026-12-28T14:26:55Z"
         },
         {
             "id": "1496163397",
             "title": "wdssmq/GesF-AGG",
             "link": "https://github.com/wdssmq/GesF-AGG",
             "summary": "用来记录和聚合各种折腾的东西，代码，文章或视频什么的…",
-            "published": "2026-12-26T22:39:20Z"
+            "published": "2026-12-27T22:48:53Z"
+        },
+        {
+            "id": "497908414",
+            "title": "wdssmq/blog-hexo",
+            "link": "https://github.com/wdssmq/blog-hexo",
+            "summary": "个人博客文章的 Hexo 构建",
+            "published": "2026-12-27T19:00:05Z"
         },
         {
             "id": "334015728",
@@ -45,13 +59,6 @@
             "link": "https://github.com/wdssmq/wdssmq",
             "summary": "关于`沉冰浮水`",
             "published": "2026-12-23T11:06:11Z"
-        },
-        {
-            "id": "217961292",
-            "title": "wdssmq/userscript",
-            "link": "https://github.com/wdssmq/userscript",
-            "summary": "各种「GM_脚本」",
-            "published": "2026-12-21T13:13:46Z"
         },
         {
             "id": "1408301503",

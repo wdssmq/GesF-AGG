@@ -2,8 +2,15 @@
     "sourceId": "cnb-wdssmq",
     "title": "wdssmq (沉冰浮水)@cnb",
     "sourceUrl": "https://cnb.cool/u/wdssmq",
-    "updated": "2026-12-26T22:39:13.093Z",
+    "updated": "2026-12-29T02:14:31.838Z",
     "entries": [
+        {
+            "id": "2136257542354997248",
+            "title": "ytecn/zblog-hexo-template",
+            "link": "https://cnb.cool/ytecn/zblog-hexo-template",
+            "summary": "用 Z-BlogPHP 管理内容、Hexo 生成静态页面、EdgeOne Makers 部署加速的博客模板。Z-BlogPHP 后台发文后，可通过部署钩子自动重新构建静态站。",
+            "published": "2026-12-28T06:38:53Z"
+        },
         {
             "id": "2120934642195107840",
             "title": "ytecn/zbp-site-deploy",
@@ -17,13 +24,6 @@
             "link": "https://cnb.cool/GesF-Lib/zbp-site-deploy",
             "summary": "在 cnb.cool 云服务器中快速部署 Z-BlogPHP 站点用于测试",
             "published": "2026-12-25T09:34:21Z"
-        },
-        {
-            "id": "2136257542354997248",
-            "title": "ytecn/zblog-hexo-template",
-            "link": "https://cnb.cool/ytecn/zblog-hexo-template",
-            "summary": "zblog-hexo-template",
-            "published": "2026-12-25T05:19:17Z"
         },
         {
             "id": "2114211961453326336",
@@ -113,7 +113,7 @@
             "id": "2133560824732430336",
             "title": "ytecn/ytecn_yuandan",
             "link": "https://cnb.cool/ytecn/ytecn_yuandan",
-            "summary": "Z-BlogPHP 测试站",
+            "summary": "基于 Z-Blog 的元旦文化传播平台",
             "published": "2026-12-22T03:16:33Z"
         },
         {
