@@ -2,14 +2,35 @@
     "sourceId": "github-wdssmq",
     "title": "wdssmq (沉冰浮水)@github",
     "sourceUrl": "https://github.com/wdssmq",
-    "updated": "2026-12-29T02:14:27.344Z",
+    "updated": "2026-12-30T00:14:48.344Z",
     "entries": [
         {
             "id": "733519262",
             "title": "wdssmq/later-url-cf",
             "link": "https://github.com/wdssmq/later-url-cf",
             "summary": "使用 Cloudflare Workers KV 存储服务收集网址并以 RSS 输出；",
-            "published": "2026-12-28T14:47:08Z"
+            "published": "2026-12-29T13:25:33Z"
+        },
+        {
+            "id": "1357955379",
+            "title": "wdssmq/ai-tools",
+            "link": "https://github.com/wdssmq/ai-tools",
+            "summary": "AI 工具指令 / SKILLS",
+            "published": "2026-12-29T09:58:08Z"
+        },
+        {
+            "id": "1496163397",
+            "title": "wdssmq/GesF-AGG",
+            "link": "https://github.com/wdssmq/GesF-AGG",
+            "summary": "用来记录和聚合各种折腾的东西，代码，文章或视频什么的…",
+            "published": "2026-12-29T08:01:01Z"
+        },
+        {
+            "id": "184008549",
+            "title": "wdssmq/zbp_live2d2",
+            "link": "https://github.com/wdssmq/zbp_live2d2",
+            "summary": "适用于 Z-BlogPHP 的看板娘插件",
+            "published": "2026-12-29T07:40:39Z"
         },
         {
             "id": "217961292",
@@ -17,13 +38,6 @@
             "link": "https://github.com/wdssmq/userscript",
             "summary": "各种「GM_脚本」",
             "published": "2026-12-28T14:26:55Z"
-        },
-        {
-            "id": "1496163397",
-            "title": "wdssmq/GesF-AGG",
-            "link": "https://github.com/wdssmq/GesF-AGG",
-            "summary": "用来记录和聚合各种折腾的东西，代码，文章或视频什么的…",
-            "published": "2026-12-27T22:48:53Z"
         },
         {
             "id": "497908414",
@@ -108,13 +122,6 @@
             "link": "https://github.com/wdssmq/daisyui-astro-rpzohb",
             "summary": "Created with StackBlitz ⚡️",
             "published": "2026-12-13T16:39:02Z"
-        },
-        {
-            "id": "1357955379",
-            "title": "wdssmq/ai-tools",
-            "link": "https://github.com/wdssmq/ai-tools",
-            "summary": "AI 工具指令 / SKILLS",
-            "published": "2026-12-13T14:09:26Z"
         },
         {
             "id": "1124019669",
