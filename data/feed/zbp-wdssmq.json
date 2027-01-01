@@ -2,7 +2,7 @@
     "sourceId": "zbp-wdssmq",
     "title": "沉冰浮水@Z-Blog 应用中心",
     "sourceUrl": "https://app.zblogcn.com/?auth=6401c4a7-89cd-48f9-a68b-d6464d8c3bc8",
-    "updated": "2026-12-31T00:23:12.492Z",
+    "updated": "2027-01-01T00:06:09.896Z",
     "entries": [
         {
             "id": "zbp-1873",
@@ -16,7 +16,7 @@
             "title": "「水水」开发工具箱",
             "link": "https://app.zblogcn.com/?id=54100",
             "summary": "开发相关的后台增强工具集",
-            "published": ""
+            "published": "2026-11-01T01:05:04+08:00"
         },
         {
             "id": "zbp-9711",
@@ -30,14 +30,14 @@
             "title": "看板娘-伊斯特瓦尔",
             "link": "https://app.zblogcn.com/?id=1821",
             "summary": "Live2D 看板娘",
-            "published": "2026-10-08T02:54:46+08:00"
+            "published": ""
         },
         {
             "id": "zbp-15575",
             "title": "一个 Z-BlogPHP 插件",
             "link": "https://app.zblogcn.com/?id=15575",
             "summary": "一个并不能证明什么的插件",
-            "published": "2026-09-28T11:48:05+08:00"
+            "published": ""
         },
         {
             "id": "zbp-53839",
@@ -58,14 +58,14 @@
             "title": "「水水」网站地图",
             "link": "https://app.zblogcn.com/?id=53121",
             "summary": "网站地址（sitemap）插件",
-            "published": "2026-07-16T15:52:06+08:00"
+            "published": ""
         },
         {
             "id": "zbp-1254",
             "title": "「水水」开发者基础工具",
             "link": "https://app.zblogcn.com/?id=1254",
             "summary": "提升开发效率的工具集",
-            "published": "2026-05-20T01:25:53+08:00"
+            "published": ""
         },
         {
             "id": "zbp-52771",
@@ -86,7 +86,7 @@
             "title": "「水水」后台管理模板化",
             "link": "https://app.zblogcn.com/?id=47359",
             "summary": "重写后台管理逻辑，不改 UI",
-            "published": "2026-05-03T16:04:25+08:00"
+            "published": ""
         }
     ]
 }

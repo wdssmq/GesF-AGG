@@ -2,21 +2,21 @@
     "sourceId": "github-wdssmq",
     "title": "wdssmq (沉冰浮水)@github",
     "sourceUrl": "https://github.com/wdssmq",
-    "updated": "2026-12-31T00:23:08.420Z",
+    "updated": "2027-01-01T00:06:07.003Z",
     "entries": [
         {
             "id": "733519262",
             "title": "wdssmq/later-url-cf",
             "link": "https://github.com/wdssmq/later-url-cf",
             "summary": "使用 Cloudflare Workers KV 存储服务收集网址并以 RSS 输出；",
-            "published": "2026-12-30T10:17:16Z"
+            "published": "2026-12-31T15:26:50Z"
         },
         {
             "id": "1496163397",
             "title": "wdssmq/GesF-AGG",
             "link": "https://github.com/wdssmq/GesF-AGG",
             "summary": "用来记录和聚合各种折腾的东西，代码，文章或视频什么的…",
-            "published": "2026-12-30T00:14:51Z"
+            "published": "2026-12-31T00:23:15Z"
         },
         {
             "id": "1357955379",
