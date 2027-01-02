@@ -2,8 +2,15 @@
     "sourceId": "cnb-wdssmq",
     "title": "wdssmq (沉冰浮水)@cnb",
     "sourceUrl": "https://cnb.cool/u/wdssmq",
-    "updated": "2026-12-29T02:14:31.838Z",
+    "updated": "2027-01-02T00:31:26.295Z",
     "entries": [
+        {
+            "id": "2078695076738121728",
+            "title": "ytecn/docs-zblogphp",
+            "link": "https://cnb.cool/ytecn/docs-zblogphp",
+            "summary": "从零开始学习 Z-Blog 主题开发，支持社区共建。Z-Blog PHP 网站开发课程教学资源平台，涵盖环境搭建、后台管理、主题开发、插件配置、代码示例、SEO 优化等内容，配套完整的教学教案与速查参考手册，适合 PHP 初学者及 Z-Blog 开发者系统学习。",
+            "published": "2027-01-01T09:43:11Z"
+        },
         {
             "id": "2136257542354997248",
             "title": "ytecn/zblog-hexo-template",
@@ -115,13 +122,6 @@
             "link": "https://cnb.cool/ytecn/ytecn_yuandan",
             "summary": "基于 Z-Blog 的元旦文化传播平台",
             "published": "2026-12-22T03:16:33Z"
-        },
-        {
-            "id": "2078695076738121728",
-            "title": "ytecn/docs-zblogphp",
-            "link": "https://cnb.cool/ytecn/docs-zblogphp",
-            "summary": "从零开始学习 Z-Blog 主题开发，支持社区共建。Z-Blog PHP 网站开发课程教学资源平台，涵盖环境搭建、后台管理、主题开发、插件配置、代码示例、SEO 优化等内容，配套完整的教学教案与速查参考手册，适合 PHP 初学者及 Z-Blog 开发者系统学习。",
-            "published": "2026-12-20T07:13:17Z"
         },
         {
             "id": "2121275418380865536",
